@@ -1,0 +1,13 @@
+{
+  "eventType": "InventoryReserved",
+  "eventVersion": "1.0",
+  "eventId": "evt-synthetic-0001",
+  "correlationId": "corr-synthetic-0001",
+  "occurredAt": "2026-12-12T10:00:00Z",
+  "reservationId": "RES-SYN-0001",
+  "orderId": "ORD-SYN-00001",
+  "sku": "SKU-0001",
+  "locationId": "STORE-001",
+  "quantity": 2,
+  "expiresAt": "2026-12-12T10:15:00Z"
+}

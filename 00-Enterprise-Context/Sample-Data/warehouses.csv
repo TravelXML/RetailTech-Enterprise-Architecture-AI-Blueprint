@@ -1,0 +1,13 @@
+warehouse_id,warehouse_name,country_code,city,type,status
+WH-001,Synthetic Distribution Centre 001,IN,Bengaluru,Distribution,Active
+WH-002,Synthetic Distribution Centre 002,SG,Singapore,Distribution,Active
+WH-003,Synthetic Distribution Centre 003,AE,Dubai,Distribution,Active
+WH-004,Synthetic Distribution Centre 004,MY,Kuala Lumpur,Distribution,Active
+WH-005,Synthetic Distribution Centre 005,TH,Bangkok,Distribution,Active
+WH-006,Synthetic Distribution Centre 006,ID,Jakarta,Distribution,Active
+WH-007,Synthetic Distribution Centre 007,PH,Manila,Distribution,Active
+WH-008,Synthetic Distribution Centre 008,VN,Ho Chi Minh City,Distribution,Active
+WH-009,Synthetic Distribution Centre 009,AU,Sydney,Fulfilment,Active
+WH-010,Synthetic Distribution Centre 010,GB,London,Fulfilment,Active
+WH-011,Synthetic Distribution Centre 011,DE,Berlin,Fulfilment,Active
+WH-012,Synthetic Distribution Centre 012,NL,Amsterdam,Fulfilment,Active

@@ -1,0 +1,21 @@
+sku,product_id,category,brand,name,base_currency,base_price,status
+SKU-0001,PROD-0001,Electronics,RetailNova Brand 1,Synthetic sample product 001,USD,23.20,Active
+SKU-0002,PROD-0001,Apparel,RetailNova Brand 2,Synthetic sample product 002,USD,26.45,Active
+SKU-0003,PROD-0001,Grocery,RetailNova Brand 3,Synthetic sample product 003,USD,29.70,Active
+SKU-0004,PROD-0002,Home,RetailNova Brand 4,Synthetic sample product 004,USD,32.95,Active
+SKU-0005,PROD-0002,Beauty,RetailNova Brand 5,Synthetic sample product 005,USD,36.20,Active
+SKU-0006,PROD-0002,Electronics,RetailNova Brand 1,Synthetic sample product 006,USD,39.45,Active
+SKU-0007,PROD-0003,Apparel,RetailNova Brand 2,Synthetic sample product 007,USD,42.70,Active
+SKU-0008,PROD-0003,Grocery,RetailNova Brand 3,Synthetic sample product 008,USD,45.95,Active
+SKU-0009,PROD-0003,Home,RetailNova Brand 4,Synthetic sample product 009,USD,49.20,Active
+SKU-0010,PROD-0004,Beauty,RetailNova Brand 5,Synthetic sample product 010,USD,52.45,Active
+SKU-0011,PROD-0004,Electronics,RetailNova Brand 1,Synthetic sample product 011,USD,55.70,Active
+SKU-0012,PROD-0004,Apparel,RetailNova Brand 2,Synthetic sample product 012,USD,58.95,Active
+SKU-0013,PROD-0005,Grocery,RetailNova Brand 3,Synthetic sample product 013,USD,62.20,Active
+SKU-0014,PROD-0005,Home,RetailNova Brand 4,Synthetic sample product 014,USD,65.45,Active
+SKU-0015,PROD-0005,Beauty,RetailNova Brand 5,Synthetic sample product 015,USD,68.70,Active
+SKU-0016,PROD-0006,Electronics,RetailNova Brand 1,Synthetic sample product 016,USD,71.95,Active
+SKU-0017,PROD-0006,Apparel,RetailNova Brand 2,Synthetic sample product 017,USD,75.20,Active
+SKU-0018,PROD-0006,Grocery,RetailNova Brand 3,Synthetic sample product 018,USD,78.45,Active
+SKU-0019,PROD-0007,Home,RetailNova Brand 4,Synthetic sample product 019,USD,81.70,Discontinued
+SKU-0020,PROD-0007,Beauty,RetailNova Brand 5,Synthetic sample product 020,USD,84.95,Discontinued

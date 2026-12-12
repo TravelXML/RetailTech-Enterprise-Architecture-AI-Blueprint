@@ -1,0 +1,13 @@
+supplier_id,supplier_name,country_code,risk_tier,status
+SUP-SYN-0001,Synthetic Supplier 001,IN,Low,Active
+SUP-SYN-0002,Synthetic Supplier 002,CN,Medium,Active
+SUP-SYN-0003,Synthetic Supplier 003,SG,High,Active
+SUP-SYN-0004,Synthetic Supplier 004,DE,Low,Active
+SUP-SYN-0005,Synthetic Supplier 005,GB,Medium,Active
+SUP-SYN-0006,Synthetic Supplier 006,MY,High,Active
+SUP-SYN-0007,Synthetic Supplier 007,TH,Low,Active
+SUP-SYN-0008,Synthetic Supplier 008,VN,Medium,Active
+SUP-SYN-0009,Synthetic Supplier 009,JP,High,Active
+SUP-SYN-0010,Synthetic Supplier 010,US,Low,Active
+SUP-SYN-0011,Synthetic Supplier 011,NL,Medium,On Hold
+SUP-SYN-0012,Synthetic Supplier 012,AE,High,On Hold
