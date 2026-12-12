@@ -1,15 +1,12 @@
-# 00-Enterprise-Context
+---
+title: "Enterprise Context"
+description: "Review the RetailNova 00 Enterprise Context architecture repository section, including scope, artefacts, relationships and navigation."
+---
 
-## Purpose
-Enterprise context and assumptions.
+# Enterprise Context
 
-## Scope
-Authoritative files and populated examples relevant to this repository component.
+Purpose: establish the canonical RetailNova profile and strategic context.
 
-## Usage
-Follow repository metadata, identifier, and relative-link conventions. Run validation after changes.
+Authoritative sample data: [retailnova-assumptions.yaml](Sample-Data/retailnova-assumptions.yaml).
 
-## Related components
-- [Enterprise context](../00-Enterprise-Context/README.md)
-- [Catalogues](../14-Architecture-Catalogues/README.md)
-- [TOGAF ADM](../09-TOGAF-ADM/README.md)
+Key records are fictional and must not be interpreted as performance claims.

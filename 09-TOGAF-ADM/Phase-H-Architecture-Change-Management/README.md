@@ -8,22 +8,48 @@ last_reviewed: "2026-12-12"---
 
 # Phase H Architecture Change Management
 
-## Purpose and objectives
-Apply this ADM phase to RetailNova with an explicit business outcome, traceable decisions and controlled implementation.
+## Purpose
+Control continuous architecture evolution.
+
+## Business context
+RetailNova is transforming fragmented commerce, inventory, fulfilment and AI capabilities across 12 countries and 1,200 stores while preserving store and payment continuity.
 
 ## Entry criteria
-- Approved scope and stakeholders
-- Available enterprise context
-- Initial requirements and known constraints
+- Approved scope and named stakeholders
+- Enterprise assumptions and baseline evidence
+- Known constraints, risks and dependencies
+- Authority to access relevant architecture records
 
-## Inputs and activities
-Use the authoritative catalogues, baseline/target documents, standards and ADRs. Run architecture review, identify gaps and record decisions.
+## Inputs
+- [Enterprise profile](../../00-Enterprise-Context/Enterprise-Profile/retailnova-profile.md)
+- [Strategic objectives](../../00-Enterprise-Context/Business-Strategy/strategic-objectives.md)
+- [Business capabilities](../../14-Architecture-Catalogues/business-capabilities.csv)
+- [Requirements](../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv)
+- [ADRs](../../14-Architecture-Catalogues/architecture-decisions.csv)
+
+## Activities
+1. Confirm scope and stakeholders.
+2. Gather baseline and target evidence.
+3. Analyze gaps, risks and dependencies.
+4. Develop and review candidate decisions.
+5. Record approvals, exceptions and follow-up actions.
+6. Update requirements and work-package traceability.
 
 ## Deliverables
-Phase deliverables are linked to the repository artefacts and are not duplicated in an independent copy.
+Change requests, impact assessments and technology lifecycle monitoring
 
-## Governance checkpoint
-Architecture Review Board review is required when scope, cost, risk or regulated operations change.
+## Governance checkpoints
+- Architecture scope review
+- Domain review
+- Architecture Review Board approval for material cost, risk or scope change
+- Security and AI governance review where applicable
+
+## Risks and dependencies
+Legacy coexistence, data quality, identity migration, regulated data movement, cloud availability, capacity and stakeholder adoption are active dependencies.
 
 ## Exit criteria
-Stakeholder approval, no unresolved critical exception, and traceability to requirements and work packages.
+- Approved outcomes and stakeholder ownership
+- No unresolved critical risk or a valid architecture exception
+- Traceability to requirements and work packages
+- Updated baseline, target and transition evidence
+

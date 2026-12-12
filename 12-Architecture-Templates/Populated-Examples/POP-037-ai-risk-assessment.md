@@ -9,13 +9,35 @@ last_reviewed: "2026-12-12"---
 # AI Risk Assessment - RetailNova Example
 
 ## RetailNova context
-This example applies ai risk assessment to omnichannel retail operations across 12 countries and 1,200 stores.
+RetailNova operates 1,200 stores across 12 countries, processes 350,000 daily orders and targets a peak of 1 million orders per day. The architecture must balance customer convenience, inventory accuracy, controlled financial actions and governed AI use.
 
-## Architectural content
-The artefact records a scoped decision, its owners, dependencies, relevant requirements and measurable acceptance criteria.
+## Scope
+This example documents ai risk assessment for the omnichannel retail modernization programme. It uses the 36-month target roadmap and distinguishes illustrative design objectives from achieved production results.
 
-## Relationships
-Related capability: [CAP-001](../../14-Architecture-Catalogues/business-capabilities.csv); related requirement: [REQ-001](../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv).
+## Populated architecture content
+- Problem: fragmented baseline capabilities limit real-time visibility and consistent governance.
+- Target: modular, API-first, event-driven services with domain ownership and auditable decisions.
+- Critical dependencies: identity, enterprise data governance, inventory consistency, cloud landing zone and observability.
+- Security: least privilege, Zero Trust controls, encryption and separation of duties.
+- AI control: recommendations require deterministic policy and human approval for business-critical actions.
 
-## Outcome
-The architecture is reviewable, traceable and suitable for implementation governance.
+## Acceptance criteria
+- Named owner and reviewer approve scope.
+- Capabilities and requirements have bidirectional traceability.
+- Material risks have owners and mitigations.
+- Implementation evidence supports Architecture Review Board conformance.
+- Target metrics are measurable and remain labelled as illustrative until verified.
+
+## RetailNova relationships
+- [RetailNova strategic objectives](../../00-Enterprise-Context/Business-Strategy/strategic-objectives.md)
+- [Business capabilities](../../14-Architecture-Catalogues/business-capabilities.csv)
+- [Requirements](../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv)
+- [ABBs](../../05-Solutions-Landscape/Architecture-Building-Blocks/abb-catalogue.csv)
+- [SBBs](../../05-Solutions-Landscape/Solution-Building-Blocks/sbb-catalogue.csv)
+
+## Approval
+Architecture owner: Chief Enterprise Architect
+Review owner: Architecture Review Board
+Status: Populated RetailNova example
+Review date: 2026-12-12
+

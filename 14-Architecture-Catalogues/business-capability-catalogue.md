@@ -1,3 +1,8 @@
+---
+title: "Business Capability Catalogue"
+description: "Read the RetailNova business capability catalogue architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Business Capability Catalogue
 
 Authoritative machine-readable catalogue: [business-capabilities.csv](business-capabilities.csv).

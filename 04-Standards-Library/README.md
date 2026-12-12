@@ -1,3 +1,8 @@
+---
+title: "04-Standards-Library"
+description: "Review the RetailNova 04 Standards Library architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 04-Standards-Library
 
 ## Purpose

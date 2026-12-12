@@ -1,3 +1,8 @@
+---
+title: "Repository Agent Instructions"
+description: "Read the RetailNova repository agent instructions architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Repository Agent Instructions
 
 - Preserve existing files and authoritative datasets.

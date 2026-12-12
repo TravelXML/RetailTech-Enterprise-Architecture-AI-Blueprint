@@ -12,3 +12,5 @@ indexes:
 	python3 scripts/generate_indexes.py
 report:
 	python3 scripts/generate_repository_report.py
+seo:
+	python3 scripts/enrich_seo_metadata.py

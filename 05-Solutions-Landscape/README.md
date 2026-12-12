@@ -1,3 +1,8 @@
+---
+title: "05-Solutions-Landscape"
+description: "Review the RetailNova 05 Solutions Landscape architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 05-Solutions-Landscape
 
 ## Purpose

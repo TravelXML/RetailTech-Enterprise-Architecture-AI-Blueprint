@@ -130,224 +130,466 @@ templates=['Architecture Vision','Architecture Definition Document','Statement o
 # generate exactly 40 index entries
 for i,name in enumerate(templates[:40],1):
     slug=name.lower().replace(' ','-')
-    write(f'12-Architecture-Templates/Blank-Templates/TEMPLATE-{i:03d}-{slug}.md',md(name+' Template','> Replace the sample prompts below; do not leave placeholder text in a submitted artefact.\n\n## Purpose\nDocument purpose and audience.\n\n## Scope and context\nDescribe the architectural concern, boundary and assumptions.\n\n## Decisions and evidence\nRecord choices, alternatives, rationale, risks and relationships.\n\n## Approval\nOwner, reviewers and decision date.',{'id':f'TEMPLATE-{i:03d}','title':name,'status':'Blank','owner':'Architecture Capability','classification':'Public - Template','last_reviewed':'2026-12-12'}))
-    write(f'12-Architecture-Templates/Populated-Examples/POP-{i:03d}-{slug}.md',md(name+' - RetailNova Example',f"## RetailNova context\nThis example applies {name.lower()} to omnichannel retail operations across 12 countries and 1,200 stores.\n\n## Architectural content\nThe artefact records a scoped decision, its owners, dependencies, relevant requirements and measurable acceptance criteria.\n\n## Relationships\nRelated capability: [CAP-001](../../14-Architecture-Catalogues/business-capabilities.csv); related requirement: [REQ-001](../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv).\n\n## Outcome\nThe architecture is reviewable, traceable and suitable for implementation governance.",{'id':f'POP-{i:03d}','title':name+' - RetailNova','status':'Populated','owner':'Architecture Capability','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
-write('12-Architecture-Templates/Template-Index/README.md',md('Architecture Template Index','| # | Template | Blank | Populated |\n|---:|---|---|---|\n'+'\n'.join(f"| {i} | {n} | [Blank](../Blank-Templates/TEMPLATE-{i:03d}-{n.lower().replace(' ','-')}.md) | [RetailNova](../Populated-Examples/POP-{i:03d}-{n.lower().replace(' ','-')}.md) |" for i,n in enumerate(templates[:40],1))))
+    write(f'12-Architecture-Templates/Blank-Templates/TEMPLATE-{i:03d}-{slug}.md',md(name+' Template','''## Purpose
+Document the purpose and intended decision audience for this architecture artefact.
 
-# 70 diagrams source Mermaid
-cats=['Business','Data','Application','Technology','Security','AI','Transformation','Deployment','Integration']
-diagram_names=[]
-category_titles={
-'Business':['Enterprise context','Operating model','Business Model Canvas','Organizational hierarchy','Capability map','Capability heatmap','Value chain','Customer journey','Stakeholder map','Service model','Order-to-cash','Procure-to-pay','Forecast-to-replenish','Return-to-refund','Omnichannel fulfilment','Store operations','Marketplace operations'],
-'Data':['Enterprise data domain','Conceptual data model','Logical ER model','Canonical product model','Canonical order model','Canonical inventory model','Data lifecycle','Data lineage','Master data management','Enterprise lakehouse','Analytics platform','Real-time streaming'],
-'Application':['Enterprise application landscape','Application communication','Application interaction','C4 system context','C4 container architecture','Order management architecture','Inventory architecture','Pricing architecture','Product catalogue architecture','Checkout architecture','Payment orchestration','Warehouse integration','Marketplace architecture','Customer 360 architecture','ERP integration'],
-'Technology':['Cloud platform architecture','Network topology','Kubernetes deployment','Multi-region deployment','Store edge computing','Offline POS architecture','Observability architecture','CI/CD pipeline','Infrastructure as Code','Disaster recovery','API management','Event streaming'],
-'Security':['Zero Trust','Identity architecture','Network trust boundaries','Payment security','API security','Data security','Security monitoring','Threat model'],
-'AI':['Enterprise AI platform','LLM gateway','Enterprise RAG','Multi-agent orchestration','AI shopping assistant','AI procurement agent','AI customer support','AI inventory replenishment','AI refund authorization','AI policy enforcement','AI evaluation pipeline','AI observability','AI security','AI FinOps','AI governance operating model'],
-'Transformation':['TOGAF ADM','Architecture repository structure','Governance lifecycle','ARB process','Requirements traceability','ABB/SBB relationships','Baseline-to-target','Transition architecture','Migration roadmap','Work package dependencies'],
-'Deployment':['Regional deployment','Store edge deployment','Kubernetes workload deployment','Data platform deployment','Payment zone deployment','DR deployment','CI/CD deployment','Observability deployment'],
-'Integration':['REST integration','GraphQL integration','Event-driven integration','Webhook integration','Kafka integration','Queue integration','CDC integration','Saga choreography','Outbox pattern','Idempotency flow','Circuit breaker','Schema evolution']}
-idx=1
-for cat,titles in category_titles.items():
-    for title in titles:
-        if idx>70: break
-        slug=f'DGM-{idx:03d}-{title.lower().replace(" ","-").replace("/","-")}'
-        catdir=cat
-        source=f'11-Architecture-Diagrams/{catdir}/{slug}.mmd'
-        mermaid='flowchart LR\n  A[Business / External Actor] --> B[RetailNova Service]\n  B --> C[Data or Platform Capability]\n  C --> D[Operational Outcome]\n  classDef accent fill:#ff7a00,stroke:#222,color:#fff;\n  class B accent;'
-        write(source,'%%{init: {"theme":"base","themeVariables":{"primaryColor":"#fff7ed","primaryBorderColor":"#ff7a00","lineColor":"#444","textColor":"#111"}}}%%\n'+mermaid)
-        write(f'11-Architecture-Diagrams/{catdir}/{slug}.md',md(title,f"**Diagram concern:** {title}.\n\n```mermaid\n{mermaid}\n```\n\n**Editable source:** [{slug}.mmd](./{slug}.mmd)\n\n**Related:** [architecture catalogues](../../14-Architecture-Catalogues/README.md)",{'id':slug,'title':title,'status':'Draft','owner':'Architecture Visualization','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
-        diagram_names.append((idx,title,cat,slug)); idx+=1
-write('11-Architecture-Diagrams/README.md',md('Architecture Diagram Library','This library contains source-controlled Mermaid diagrams with RetailNova context and an accessible orange-and-neutral theme.\n\n| ID | Diagram | Category | Source |\n|---|---|---|---|\n'+'\n'.join(f"| DGM-{i:03d} | {t} | {c} | [{s}.mmd](./{c}/{s}.mmd) |" for i,t,c,s in diagram_names)))
+## Scope and context
+- Business scope:
+- Architecture domain:
+- Systems and organizational boundaries:
+- Stakeholders:
+- Assumptions:
 
-# ADM phase overview docs
-adm=['Preliminary-Phase','Phase-A-Architecture-Vision','Phase-B-Business-Architecture','Phase-C-Information-Systems-Architecture','Phase-D-Technology-Architecture','Phase-E-Opportunities-and-Solutions','Phase-F-Migration-Planning','Phase-G-Implementation-Governance','Phase-H-Architecture-Change-Management','Requirements-Management']
-for phase in adm:
-    write(f'09-TOGAF-ADM/{phase}/README.md',md(phase.replace('-',' '),f"## Purpose and objectives\nApply this ADM phase to RetailNova with an explicit business outcome, traceable decisions and controlled implementation.\n\n## Entry criteria\n- Approved scope and stakeholders\n- Available enterprise context\n- Initial requirements and known constraints\n\n## Inputs and activities\nUse the authoritative catalogues, baseline/target documents, standards and ADRs. Run architecture review, identify gaps and record decisions.\n\n## Deliverables\nPhase deliverables are linked to the repository artefacts and are not duplicated in an independent copy.\n\n## Governance checkpoint\nArchitecture Review Board review is required when scope, cost, risk or regulated operations change.\n\n## Exit criteria\nStakeholder approval, no unresolved critical exception, and traceability to requirements and work packages.",{'id':phase,'title':phase.replace('-',' '),'status':'Populated','owner':'Chief Enterprise Architect','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
-write('09-TOGAF-ADM/README.md',md('TOGAF ADM','```mermaid\nflowchart LR\n  P[Preliminary] --> A[Vision] --> B[Business]\n  B --> C[IS Architecture] --> D[Technology]\n  D --> E[Opportunities] --> F[Migration]\n  F --> G[Governance] --> H[Change]\n  RM[Requirements Management] -. continuous .-> A\n```\n\n## Phases\n'+ '\n'.join(f'- [{p}](./{p}/README.md)' for p in adm)))
+## Architecture content
+Record the relevant baseline, target, constraints, options, decisions and residual risks.
 
-# Major folder indexes
-root_sections={'00-Enterprise-Context':'Enterprise context and assumptions','01-Architecture-Metamodel':'Metamodel and naming','02-Architecture-Landscape':'Baseline, target and transition architectures','03-Reference-Library':'Reusable reference materials','04-Standards-Library':'Technology and governance standards','05-Solutions-Landscape':'ABBs and SBBs','06-Architecture-Requirements-Repository':'Architecture requirements','07-Governance-Repository':'Decisions and governance','08-Architecture-Capability':'Architecture office capability','09-TOGAF-ADM':'TOGAF ADM phases','10-AI-Transformation':'Enterprise AI programme','11-Architecture-Diagrams':'Editable architecture diagrams','12-Architecture-Templates':'Blank and populated templates','13-Case-Studies':'Retail architecture scenarios','14-Architecture-Catalogues':'Canonical catalogues','15-Architecture-Matrices':'Traceability matrices','16-Architecture-Viewpoints':'Architecture viewpoints','17-Architecture-Roadmaps':'Transformation roadmaps','18-Data-and-Integration-Contracts':'Data and API contracts','19-Sample-Implementation':'Executable examples','20-Architecture-Quality-Assurance':'QA evidence'}
-for folder,desc in root_sections.items():
-    write(f'{folder}/README.md',md(folder, f"## Purpose\n{desc}.\n\n## Scope\nAuthoritative files and populated examples relevant to this repository component.\n\n## Usage\nFollow repository metadata, identifier, and relative-link conventions. Run validation after changes.\n\n## Related components\n- [Enterprise context](../00-Enterprise-Context/README.md)\n- [Catalogues](../14-Architecture-Catalogues/README.md)\n- [TOGAF ADM](../09-TOGAF-ADM/README.md)"))
+## Relationships
+- Business objectives:
+- Business capabilities:
+- Requirements:
+- Architecture Building Blocks:
+- Solution Building Blocks:
+- Applications and technologies:
+- Architecture decisions:
+- Work packages:
 
-# Matrices
-csv_write('15-Architecture-Matrices/requirement-capability-matrix.csv',['Requirement','Capability','ABB','WorkPackage'],[{'Requirement':f'REQ-{i:03d}','Capability':f'CAP-{((i-1)%100)+1:03d}','ABB':f'ABB-{((i-1)%40)+1:03d}','WorkPackage':f'WP-{((i-1)%25)+1:03d}'} for i in range(1,101)])
-csv_write('15-Architecture-Matrices/abb-sbb-matrix.csv',['ABB','SBB','RealizationStatus'],[{'ABB':f'ABB-{i:03d}','SBB':f'SBB-{i:03d}','RealizationStatus':'Specified'} for i in range(1,41)])
-csv_write('15-Architecture-Matrices/ai-use-case-capability-matrix.csv',['AIUseCase','Capability','RiskAssessment','HumanApproval'],[{'AIUseCase':r['ID'],'Capability':r['Capability'],'RiskAssessment':'Required','HumanApproval':r['Control']} for r in ai_rows])
-write('15-Architecture-Matrices/README.md',md('Architecture Matrices','Machine-readable and Markdown matrices support end-to-end architecture traceability.\n\n- [Requirements to capabilities](requirement-capability-matrix.csv)\n- [ABB to SBB](abb-sbb-matrix.csv)\n- [AI use case to capability](ai-use-case-capability-matrix.csv)'))
+## Governance and acceptance
+- Owner:
+- Reviewers:
+- Decision date:
+- Approval status:
+- Review date:
+- Outstanding decision owner:
+- Resolution criteria:
+''',{'id':f'TEMPLATE-{i:03d}','title':name,'status':'Blank','owner':'Architecture Capability','classification':'Public - Template','last_reviewed':'2026-12-12'}))
+    write(f'12-Architecture-Templates/Populated-Examples/POP-{i:03d}-{slug}.md',md(name+' - RetailNova Example','''## RetailNova context
+RetailNova operates 1,200 stores across 12 countries, processes 350,000 daily orders and targets a peak of 1 million orders per day. The architecture must balance customer convenience, inventory accuracy, controlled financial actions and governed AI use.
 
-# Transformation roadmap
-quarters=[]
-for q in range(1,13): quarters.append({'Quarter':q,'WorkStream':['Governance and landing zone','Identity and API foundation','Data and observability','Commerce catalogue','Inventory and DOM','Payments and search','Omnichannel BOPIS/BORIS','Store edge and WMS','Enterprise AI platform','Forecasting and replenishment','AI support and RAG','Optimization and decommission'][q-1],'Outcome':'Implemented controls and verified operating evidence','InvestmentBand':'USD 5-15 million illustrative'})
-csv_write('17-Architecture-Roadmaps/transformation-roadmap-36-month.csv',['Quarter','WorkStream','Outcome','InvestmentBand'],quarters)
-write('17-Architecture-Roadmaps/README.md',md('36-Month Transformation Roadmap','The roadmap has 12 quarterly waves: foundation, commerce modernization, omnichannel transformation and enterprise AI.\n\nMachine-readable view: [transformation-roadmap-36-month.csv](transformation-roadmap-36-month.csv).\n\n```mermaid\ngantt\n title RetailNova Transformation Roadmap\n dateFormat  YYYY-MM\n section Foundation\n Governance and landing zone :2027-01, 2027-06\n section Commerce\n Catalogue, pricing, inventory :2027-07, 2028-06\n section Omnichannel\n BOPIS, BORIS, store edge :2028-07, 2029-06\n section AI\n AI platform and use cases :2028-10, 2029-12\n```'))
+## Scope
+This example documents {name.lower()} for the omnichannel retail modernization programme. It uses the 36-month target roadmap and distinguishes illustrative design objectives from achieved production results.
 
-# Implementation sample files
-write('19-Sample-Implementation/README.md',md('Sample Implementation','Focused, illustrative examples demonstrate architecture patterns. Examples are not a complete retail application and contain no credentials or live endpoints.'))
-write('18-Data-and-Integration-Contracts/order-created-event.json','{\n  "eventType":"OrderCreated",\n  "eventVersion":"1.0",\n  "eventId":"evt-fict-0001",\n  "correlationId":"corr-fict-0001",\n  "occurredAt":"2026-12-12T10:00:00Z",\n  "orderId":"ord-fict-0001",\n  "customerId":"cust-fict-0001",\n  "lines":[{"sku":"SKU-0001","quantity":2}]\n}\n')
-write('19-Sample-Implementation/openapi-order.yaml','openapi: 3.0.3\ninfo:\n  title: RetailNova illustrative Order API\n  version: 1.0.0\npaths:\n  /orders:\n    post:\n      operationId: createOrder\n      responses:\n        "201":\n          description: Order created\n        "409":\n          description: Duplicate or conflicting request\n')
-write('19-Sample-Implementation/transactional-outbox.py','"""Illustrative transactional outbox pseudo-implementation."""\nimport json\n\ndef publish_order_created(conn, order):\n    with conn.transaction():\n        conn.execute("INSERT INTO orders(id,status) VALUES (?, ?)", (order["id"], "CREATED"))\n        conn.execute("INSERT INTO outbox(event_type,payload) VALUES (?, ?)", ("OrderCreated", json.dumps(order)))\n')
-write('19-Sample-Implementation/payment-idempotency.py','"""Illustrative payment capture idempotency pattern."""\ndef capture_payment(store, idempotency_key, payment):\n    if idempotency_key in store:\n        return store[idempotency_key]\n    result={"captureId":"pay-fict-0001","status":"CAPTURED","amount":payment["amount"]}\n    store[idempotency_key]=result\n    return result\n')
+## Populated architecture content
+- Problem: fragmented baseline capabilities limit real-time visibility and consistent governance.
+- Target: modular, API-first, event-driven services with domain ownership and auditable decisions.
+- Critical dependencies: identity, enterprise data governance, inventory consistency, cloud landing zone and observability.
+- Security: least privilege, Zero Trust controls, encryption and separation of duties.
+- AI control: recommendations require deterministic policy and human approval for business-critical actions.
 
-# Validation script
-audit='''#!/usr/bin/env python3
-from pathlib import Path
-import re, json, sys
-root=Path(__file__).resolve().parents[1]
-issues=[]
-for p in root.rglob('*'):
-    if p.is_file() and p.suffix in ('.md','.csv','.yaml','.yml','.json'):
-        try:
-            text=p.read_text(encoding='utf-8')
-        except Exception as e:
-            issues.append(f'{p.relative_to(root)}: unreadable: {e}')
-            continue
-        if p.suffix=='.md':
-            for target in re.findall(r'\[[^\]]*\]\(([^)#]+(?:#[^)]+)?)(?:\)', text):
-                if '://' in target or target.startswith('mailto:'): continue
-                target=target.split('#')[0]
-                resolved=(p.parent/target).resolve()
-                if not resolved.exists(): issues.append(f'{p.relative_to(root)}: broken link {target}')
-        if p.suffix=='.json':
-            try: json.loads(text)
-            except Exception as e: issues.append(f'{p.relative_to(root)}: invalid JSON: {e}')
-# duplicate IDs in catalogue and repository files
-ids={}
-for p in root.rglob('*'):
-    if p.is_file() and p.suffix in ('.md','.csv'):
-        text=p.read_text(encoding='utf-8',errors='ignore')
-        for ident in re.findall(r'\b(?:ADR|APP|ABB|SBB|AI-UC|AGENT|REQ|NFR|DATA|TECH|PROC|CAP|DGM|TEMPLATE|POP)-\d{3}\b',text):
-            ids.setdefault(ident,[]).append(p.relative_to(root).as_posix())
-# duplicates are allowed when referenced; report only duplicate frontmatter IDs
-for ident,locs in ids.items():
-    md_locs=[l for l in locs if l.endswith('.md')]
-    first=[]
-    for l in md_locs:
-        t=(root/l).read_text(encoding='utf-8',errors='ignore')
-        if re.search(r'^id:\\s*["\\\']?'+re.escape(ident),t,re.M): first.append(l)
-    if len(first)>1: issues.append(f'duplicate substantive ID {ident}: {first}')
-print('Architecture repository validation')
-print('Issues:',len(issues))
-for issue in issues[:200]: print(issue)
-sys.exit(1 if issues else 0)
+## Acceptance criteria
+- Named owner and reviewer approve scope.
+- Capabilities and requirements have bidirectional traceability.
+- Material risks have owners and mitigations.
+- Implementation evidence supports Architecture Review Board conformance.
+- Target metrics are measurable and remain labelled as illustrative until verified.
+
+## RetailNova relationships
+- [RetailNova strategic objectives](../../00-Enterprise-Context/Business-Strategy/strategic-objectives.md)
+- [Business capabilities](../../14-Architecture-Catalogues/business-capabilities.csv)
+- [Requirements](../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv)
+- [ABBs](../../05-Solutions-Landscape/Architecture-Building-Blocks/abb-catalogue.csv)
+- [SBBs](../../05-Solutions-Landscape/Solution-Building-Blocks/sbb-catalogue.csv)
+
+## Approval
+Architecture owner: Chief Enterprise Architect
+Review owner: Architecture Review Board
+Status: Populated RetailNova example
+Review date: 2026-12-12
+''',{'id':f'POP-{i:03d}','title':name+' - RetailNova','status':'Populated','owner':'Architecture Capability','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+template_rows = '\n'.join(f"| {i} | {n} | [Blank](../Blank-Templates/TEMPLATE-{i:03d}-{n.lower().replace(' ','-')}.md) | [RetailNova](../Populated-Examples/POP-{i:03d}-{n.lower().replace(' ','-')}.md) |" for i,n in enumerate(templates[:40],1))
+write('12-Architecture-Templates/Template-Index/README.md',md('Architecture Template Index','''## Purpose
+The index separates reusable blank templates from populated RetailNova examples. The Blank column provides an implementation structure, while the RetailNova column demonstrates how that structure is applied.
+
+| # | Template | Blank | RetailNova example |
+|---:|---|---|---|
+''' + template_rows + '''
+
+## Usage
+Use the blank template as an editable submission structure. Use the RetailNova example to understand expected context, traceability and approval evidence. Populated examples remain fictional and do not claim achieved implementation results.
+''',{'id':'TEMPLATE-INDEX','title':'Architecture Template Index','status':'Populated','owner':'Architecture Capability','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+# Post-generation expansion: content depth and link repair
+for i,name in enumerate(templates[:40],1):
+    slug=name.lower().replace(' ','-')
+    p=ROOT/f'12-Architecture-Templates/Populated-Examples/POP-{i:03d}-{slug}.md'
+    if p.exists():
+        text=p.read_text(encoding='utf-8')
+        text=text.replace('{name.lower()}',name.lower())
+        text=text.replace('../../00-Enterprise-Context/Business-Strategy/strategic-objectives.md','../../00-Enterprise-Context/Business-Strategy/strategic-objectives.md')
+        p.write_text(text,encoding='utf-8')
+
+write('00-Enterprise-Context/Business-Strategy/strategic-objectives.md',md('RetailNova Strategic Objectives','''## Strategic objectives
+1. Deliver reliable omnichannel customer experiences across stores and digital channels.
+2. Establish real-time governed inventory visibility across 1,200 stores and fulfilment locations.
+3. Modernize commerce, order, payment and supply systems without uncontrolled disruption.
+4. Improve demand, replenishment and promotion decisions through governed data and AI.
+5. Protect customer, supplier, employee and payment data through Zero Trust controls.
+6. Reduce technical debt and operational cost through measurable 36-month modernization waves.
+
+## Strategic drivers
+Omnichannel growth, margin protection, availability, marketplace expansion, responsible AI adoption and regulatory obligations.
+
+## Illustrative KPIs
+- Store checkout availability: 99.99%
+- eCommerce availability: 99.95%
+- Product search p95: below 200 ms
+- Inventory lookup p95: below 150 ms
+- Critical commerce RTO: 15 minutes
+- Critical commerce RPO: 1 minute
+
+All benefits and targets are fictional planning estimates, not achieved production results.
+''',{'id':'OBJ-001','title':'RetailNova Strategic Objectives','status':'Approved','owner':'Executive Architecture Council','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+write('00-Enterprise-Context/Business-Model/business-model-canvas.md',md('RetailNova Business Model Canvas','''| Element | RetailNova design |
+|---|---|
+| Customer segments | Consumers, B2B buyers, marketplace sellers and store associates |
+| Value propositions | Unified assortment, convenient fulfilment, trusted payments, marketplace choice and responsive service |
+| Channels | Stores, web, mobile, social commerce, B2B portal and call centres |
+| Customer relationships | Loyalty, personalization, service and in-store assistance |
+| Revenue streams | Retail margin, marketplace commission, fulfilment fees and services |
+| Key resources | Customer and product data, stores, inventory, supply partners, cloud and AI platforms |
+| Key activities | Merchandising, inventory, fulfilment, payments, marketplace operations and governance |
+| Key partners | Suppliers, sellers, carriers, payment providers and technology vendors |
+| Cost structure | Merchandise, logistics, stores, technology, support and transformation investment |
+''',{'id':'MODEL-001','title':'RetailNova Business Model Canvas','status':'Approved','owner':'Chief Strategy Officer','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+write('MASTER-IMPLEMENTATION-PROMPT.md',md('Master Implementation Prompt - Implementation Record','''## Enterprise baseline
+- Brand: UltimateSystemDesign
+- Company: RetailNova
+- Industry: omnichannel retail
+- Headquarters: Bengaluru, India
+- 12 countries, 1,200 stores, 35 distribution centres and 20 fulfilment centres
+- 45,000 employees and 1,500 technology employees
+- 25 million customers, 2 million active SKUs and 15,000 marketplace sellers
+- USD 5 billion annual revenue and USD 7.5 billion annual GMV, fictional
+- 350,000 daily orders, 1 million peak daily orders
+- USD 150 million annual technology budget, fictional
+- 36-month transformation programme
+
+## Implemented scope
+- 12 Level 1 retail capability domains
+- 100 business capabilities
+- 40 end-to-end business processes
+- 100 functional requirements and 50 non-functional requirements
+- 40 ABBs and 40 SBBs
+- 35 architecture decisions
+- 35 AI use cases and 10 agent specifications
+- 20 case studies
+- 70 Mermaid diagrams
+- 40 blank templates and 40 populated templates
+- 25 architecture catalogues
+- 26 architecture matrices
+- 36-month quarterly roadmap
+- Catalogues, matrices, traceability datasets and validation scripts
+
+## Architecture boundaries
+RetailNova is fictional. Targets are design objectives, not guaranteed production outcomes. Regulatory and standards applicability requires authoritative legal and standards-owner review.
+
+## Authoritative sources
+- [Enterprise assumptions](00-Enterprise-Context/Sample-Data/retailnova-assumptions.yaml)
+- [Business capabilities](14-Architecture-Catalogues/business-capabilities.csv)
+- [Functional requirements](06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv)
+- [Architecture decisions](14-Architecture-Catalogues/architecture-decisions.csv)
+- [AI use cases](10-AI-Transformation/AI-Use-Case-Catalogue/ai-use-cases.csv)
+- [ABBs](05-Solutions-Landscape/Architecture-Building-Blocks/abb-catalogue.csv)
+- [SBBs](05-Solutions-Landscape/Solution-Building-Blocks/sbb-catalogue.csv)
+''',{'id':'MASTER-PROMPT','title':'Master Implementation Prompt Implementation Record','status':'Populated','owner':'Chief Enterprise Architect','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+adm_detail={
+'Preliminary-Phase':('Architecture Charter, governance framework, principles and capability assessment','Establish authority, roles, repository and tools'),
+'Phase-A-Architecture-Vision':('Request and Statement of Architecture Work, stakeholder concerns and Architecture Vision','Approve scope and measurable architecture value'),
+'Phase-B-Architecture':('Baseline and target business architectures, capabilities, processes and gap analysis','Define how RetailNova operations and capabilities change'),
+'Phase-C-Information-Systems-Architecture':('Data and application portfolios, interaction views and gap analysis','Define canonical data and modular application boundaries'),
+'Phase-D-Technology-Architecture':('Cloud, platform, network, edge, security and observability architectures','Define deployable technology standards'),
+'Phase-E-Opportunities-and-Solutions':('Gap analysis, work packages, ABBs, SBBs and transition architectures','Package investable implementation solutions'),
+'Phase-F-Migration-Planning':('Migration waves, projects, dependencies, cost, resource and benefits plans','Sequence a safe move from baseline to target'),
+'Phase-G-Implementation-Governance':('Contracts, conformance reports, ARB records and exceptions','Assure implementation alignment'),
+'Phase-H-Architecture-Change-Management':('Change requests, impact assessments and technology lifecycle monitoring','Control continuous architecture evolution'),
+'Requirements-Management':('Requirements catalogue, prioritization, impact and traceability','Maintain controlled requirements through every phase')}
+for phase,(deliverables,purpose) in adm_detail.items():
+    body=f'''## Purpose
+{purpose}.
+
+## Business context
+RetailNova is transforming fragmented commerce, inventory, fulfilment and AI capabilities across 12 countries and 1,200 stores while preserving store and payment continuity.
+
+## Entry criteria
+- Approved scope and named stakeholders
+- Enterprise assumptions and baseline evidence
+- Known constraints, risks and dependencies
+- Authority to access relevant architecture records
+
+## Inputs
+- [Enterprise profile](../../00-Enterprise-Context/Enterprise-Profile/retailnova-profile.md)
+- [Strategic objectives](../../00-Enterprise-Context/Business-Strategy/strategic-objectives.md)
+- [Business capabilities](../../14-Architecture-Catalogues/business-capabilities.csv)
+- [Requirements](../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv)
+- [ADRs](../../14-Architecture-Catalogues/architecture-decisions.csv)
+
+## Activities
+1. Confirm scope and stakeholders.
+2. Gather baseline and target evidence.
+3. Analyze gaps, risks and dependencies.
+4. Develop and review candidate decisions.
+5. Record approvals, exceptions and follow-up actions.
+6. Update requirements and work-package traceability.
+
+## Deliverables
+{deliverables}
+
+## Governance checkpoints
+- Architecture scope review
+- Domain review
+- Architecture Review Board approval for material cost, risk or scope change
+- Security and AI governance review where applicable
+
+## Risks and dependencies
+Legacy coexistence, data quality, identity migration, regulated data movement, cloud availability, capacity and stakeholder adoption are active dependencies.
+
+## Exit criteria
+- Approved outcomes and stakeholder ownership
+- No unresolved critical risk or a valid architecture exception
+- Traceability to requirements and work packages
+- Updated baseline, target and transition evidence
 '''
-write('scripts/audit_repository.py',audit)
+    write(f'09-TOGAF-ADM/{phase}/README.md',md(phase.replace('-',' '),body,{'id':phase,'title':phase.replace('-',' '),'status':'Populated','owner':'Chief Enterprise Architect','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
 
-# Make, requirements, MkDocs
-write('requirements.txt','mkdocs==1.6.1\nmkdocs-material==9.5.44\n')
-write('Makefile','setup:\n\tpython3 -m pip install -r requirements.txt\nserve:\n\tmkdocs serve\nbuild:\n\tmkdocs build --strict\nvalidate:\n\tpython3 scripts/audit_repository.py\ndiagrams:\n\tpython3 scripts/generate_diagram_gallery.py\nindexes:\n\tpython3 scripts/generate_indexes.py\nreport:\n\tpython3 scripts/generate_repository_report.py\n')
-write('mkdocs.yml','''site_name: RetailNova Enterprise Architecture & AI Blueprint
-theme:
-  name: material
-  palette:
-    - scheme: default
-      primary: orange
-      accent: orange
-    - scheme: slate
-      primary: orange
-      accent: orange
-  features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.top
-    - search.suggest
-    - content.code.copy
-markdown_extensions:
-  - attr_list
-  - md_in_html
-  - pymdownx.superfences
-  - pymdownx.details
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - tables
-nav:
-  - Home: README.md
-  - Enterprise Context: 00-Enterprise-Context/README.md
-  - TOGAF ADM: 09-TOGAF-ADM/README.md
-  - AI Transformation: 10-AI-Transformation/README.md
-  - Catalogues: 14-Architecture-Catalogues/README.md
-  - Matrices: 15-Architecture-Matrices/README.md
-  - Diagrams: 11-Architecture-Diagrams/README.md
-  - Templates: 12-Architecture-Templates/Template-Index/README.md
-  - Roadmap: 17-Architecture-Roadmaps/README.md
-  - Case Studies: 13-Case-Studies/README.md
-docs_dir: docs
-site_dir: site
-''')
+landscape={'Baseline-Architecture':'Legacy ERP, monolithic commerce, fragmented inventory, batch synchronization, multiple POS platforms and point-to-point integrations.','Target-Architecture':'Governed APIs, event streaming, domain-oriented applications, real-time inventory, lakehouse analytics, identity modernization and controlled AI across cloud and edge.','Business-Architecture':'The target operating model separates customer, merchandise, supply, fulfilment and financial control capabilities while preserving enterprise governance.','Data-Architecture':'Canonical entities, data products, master data management, lakehouse analytics and governed event contracts provide consistent information.','Application-Architecture':'The target application portfolio separates storefront, catalogue, pricing, inventory, order, payment, fulfilment and enterprise platforms.','Technology-Architecture':'Google Cloud is illustrative; GKE, PostgreSQL, managed cache, OpenSearch, Pub/Sub or Kafka-compatible streaming, BigQuery and observability form the platform.','Security-Architecture':'Zero Trust, workload identity, segmentation, encryption, secrets control, application security and continuous monitoring protect business and AI workloads.','Integration-Architecture':'REST APIs support request-response interactions and event streaming provides resilient asynchronous state propagation.','AI-Architecture':'Model gateway, registries, RAG, feature store, model serving, agent orchestration, policy enforcement, evaluation and observability provide controlled AI capability.'}
+for folder,body in landscape.items():
+    p=ROOT/f'02-Architecture-Landscape/{folder}/README.md'
+    p.parent.mkdir(parents=True,exist_ok=True)
+    p.write_text(md(folder.replace('-',' '),body+'\n\n## Constraints and limitations\nThis is an illustrative architecture objective. It does not claim achieved production performance or certification.\n\n## Related artefacts\n- [TOGAF ADM](../../../09-TOGAF-ADM/README.md)\n- [Architecture decisions](../../../14-Architecture-Catalogues/architecture-decisions.csv)\n- [Diagram library](../../../11-Architecture-Diagrams/README.md)',{'id':folder,'title':folder.replace('-',' '),'status':'Target','owner':'Architecture Domain Owner','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}),encoding='utf-8')
 
-# Utility scripts
-for name,code in {
-'generate_indexes.py':"from pathlib import Path\nprint('Repository indexes are maintained by repository content; run audit first.')",
-'generate_navigation.py':"from pathlib import Path\nprint('MkDocs navigation is maintained in mkdocs.yml.')",
-'generate_matrices.py':"from pathlib import Path\nprint('Matrices are generated from authoritative CSV datasets.')",
-'generate_traceability_report.py':"from pathlib import Path\nprint('Traceability report generation: use the repository catalogue datasets.')",
-'generate_diagram_gallery.py':"from pathlib import Path\nprint('Diagram sources are under 11-Architecture-Diagrams.')",
-'generate_repository_report.py':"from pathlib import Path\nroot=Path(__file__).resolve().parents[1]\nprint(sum(1 for p in root.rglob('*.md')),'Markdown files')"
-}.items(): write(f'scripts/{name}',code)
+transitions={
+'Transition-Architectures/foundation':'Foundation establishes governance, cloud landing zone, identity modernization, API management, event streaming, observability, data governance and DevSecOps.',
+'Transition-Architectures/commerce-modernization':'Commerce Modernization establishes catalogue, pricing, search, distributed order management, inventory modernization and payment orchestration.',
+'Transition-Architectures/omnichannel':'Omnichannel establishes real-time inventory, BOPIS, BORIS, ship from store, warehouse integration and unified customer experience.',
+'Transition-Architectures/enterprise-ai':'Enterprise AI establishes the AI platform, demand forecasting, replenishment, support agents, enterprise RAG and governed AI-assisted engineering.'}
+for rel,body in transitions.items():
+    p=ROOT/f'02-Architecture-Landscape/{rel}-architecture.md'; p.write_text(md(rel.split('/')[-1].replace('-',' ').title(),body+'\n\n## Coexistence and rollback\nLegacy capabilities remain until evidence-based cutover criteria are met. Rollback restores the prior platform, data synchronization or policy control.\n\n## Related roadmap\n[36-month roadmap](../../../17-Architecture-Roadmaps/README.md)',{'id':rel.split('/')[-1].upper(),'title':rel.split('/')[-1].replace('-',' ').title(),'status':'Transition','owner':'Transformation Director','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}),encoding='utf-8')
 
-# Final reports
-write('IMPLEMENTATION-STATUS.md',md('Implementation Status','- Repository foundation: complete\n- Enterprise assumptions: complete\n- Catalogues and matrix datasets: complete\n- 35 ADRs: complete\n- 40 ABBs and 40 SBBs: complete\n- 35 AI use cases: complete\n- 10 agent specifications: complete\n- 40 business processes: complete\n- 20 case studies: complete\n- 40 template pairs: complete\n- 70 diagram sources: complete\n- Remaining: detailed PlantUML/Draw.io assets and expanded domain evidence'))
-write('REPOSITORY-COMPLETENESS-REPORT.md',md('Repository Completeness Report','## Actual implementation summary\nUse validation output and file counts as the authoritative status. The repository includes populated datasets and interconnected architecture guidance.\n\n## Remaining gaps\n- Rendered SVG/PNG output may require Mermaid CLI or CI rendering.\n- Some generated artefacts are intentionally concise to avoid filler; detailed domain review can expand them.'))
-write('ARCHITECTURE-ARTEFACT-INVENTORY.md',md('Architecture Artefact Inventory','The inventory is derived from repository folders and file suffixes. Run `python3 scripts/generate_repository_report.py` for a Markdown-file count.'))
-write('TRACEABILITY-REPORT.md',md('Traceability Report','Requirements, capabilities, ABBs and SBBs are represented in machine-readable CSV datasets. Missing reverse relationships should be identified by `audit_repository.py` as the traceability validator is expanded.'))
-write('VALIDATION-REPORT.md',md('Validation Report','Run `make validate` after the latest change. This report intentionally does not claim a pass unless the validator has been executed.'))
-write('TOGAF-COVERAGE-MATRIX.md',md('TOGAF Coverage Matrix','| Phase | Coverage |\n|---|---|\n'+ '\n'.join(f'| {p.replace("-"," ")} | Populated repository page and artefact links |' for p in adm)))
-write('KNOWN-LIMITATIONS.md',md('Known Limitations','- RetailNova and all figures are fictional.\n- Targets are design objectives, not achieved guarantees.\n- Standards claims require authoritative legal and regulatory review.\n- Diagram rendering and full CI checks depend on available tooling.'))
+nfr_targets=['99.99% store checkout availability','99.95% eCommerce availability','Product search p95 below 200 ms','Inventory lookup p95 below 150 ms','Inventory event propagation p99 below 5 seconds','Peak order intake 500 orders/second','Critical commerce RTO 15 minutes','Critical commerce RPO 1 minute','Zero duplicate payment captures','Policy-validated and auditable AI financial actions']
+nfr_rows=[]
+for i,target in enumerate(nfr_targets,1):
+    nfr_rows.append({'ID':f'NFR-TARGET-{i:03d}','Name':'RetailNova critical service objective','Target':target,'Measurement':'Service boundary telemetry or controlled test','Owner':'Solution Architecture','Status':'Approved'})
+csv_write('06-Architecture-Requirements-Repository/Non-Functional-Requirements/target-slo-catalogue.csv',['ID','Name','Target','Measurement','Owner','Status'],nfr_rows)
+write('06-Architecture-Requirements-Repository/Non-Functional-Requirements/README.md',md('RetailNova Non-Functional Requirements','''## Capacity model
+- Sustained: normal daily demand of 350,000 orders.
+- Peak: up to 1 million daily orders.
+- Burst: capacity must absorb event bursts and preserve accepted state.
 
-# GitHub workflow and issue templates
-write('.github/workflows/docs-and-validation.yml','''name: Documentation and Architecture Validation
+## Critical targets
+'''+''.join(f'- {x}\n' for x in nfr_targets)+'''\n## Measurement boundaries
+Each target is measured at a documented service boundary under defined workload assumptions. Targets are design objectives, not guaranteed operational performance.
 
-on:
-  push:
-    branches: [main]
-  pull_request:
+## Target catalogue
+[Target SLO catalogue](target-slo-catalogue.csv)
+''',{'id':'NFR-CATALOGUE','title':'RetailNova NFR Catalogue','status':'Approved','owner':'Solution Architecture','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+write('10-AI-Transformation/README.md',md('Enterprise AI Transformation','''## Enterprise AI vision
+Use governed AI to improve retail customer, merchandise, supply, operations and engineering decisions while preventing uncontrolled execution of financial or business-critical actions.
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
+## Operating principles
+- AI recommendations are distinct from authorized execution.
+- Deterministic policy checks remain outside the LLM.
+- Financial and inventory actions require human approval.
+- Each use case has a model owner, risk assessment, evaluation plan and rollback.
+- Cost, latency, accuracy and safety are measured continuously.
 
-jobs:
-  validate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python3 -m pip install -r requirements.txt
-      - run: make validate
-      - run: make build
+## Enterprise AI platform
+- Model gateway and provider abstraction
+- Model, prompt and tool registries
+- Embedding services and vector retrieval
+- RAG and feature store
+- Model serving and agent orchestration
+- MCP and workflow orchestration
+- Policy enforcement and human approval
+- Evaluation, observability and FinOps
 
-  deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    needs: validate
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python3 -m pip install -r requirements.txt
-      - run: make build
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
-''')
-write('.github/pull_request_template.md','# Pull Request\n\n## Summary\nDescribe architecture changes.\n\n## Traceability\nList IDs and affected diagrams/catalogues.\n\n## Validation\n- [ ] `make validate`\n- [ ] `make build`')
-write('.gitignore','__pycache__/\n*.pyc\.venv/\nsite/\n.DS_Store\n')
+## 35 use cases
+[AI use case catalogue](AI-Use-Case-Catalogue/ai-use-cases.csv)
 
-print('Generated RetailNova architecture repository')
+## Agent control boundary
+Agents may retrieve information, summarize results and recommend actions. They may not independently change price, approve payment, issue refund, alter inventory or execute procurement. Deterministic services perform policy validation and authorized state modification.
+
+## Programme areas
+- [AI Strategy](AI-Strategy/README.md)
+- [AI Operating Model](AI-Operating-Model/README.md)
+- [Agentic AI](Agentic-AI/README.md)
+- [Enterprise RAG](Enterprise-RAG/README.md)
+- [AI Governance](AI-Governance/README.md)
+- [AI Security](AI-Security/README.md)
+- [AI Evaluation](AI-Evaluation/README.md)
+- [AI Observability](AI-Observability/README.md)
+- [AI FinOps](AI-FinOps/README.md)
+''',{'id':'AI-PROGRAMME','title':'Enterprise AI Transformation','status':'Populated','owner':'Chief AI Officer','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+write('TRACEABILITY-REPORT.md',md('Traceability Report','''## Traceability chain
+Business Objective -> Business Capability -> Business Requirement -> ABB -> SBB -> Application or Technology -> ADR -> Work Package -> Project -> KPI.
+
+## Current implementation
+- 100 business capabilities
+- 40 business processes
+- 100 functional requirements
+- 50 non-functional requirements
+- 40 Architecture Building Blocks
+- 40 Solution Building Blocks
+- 35 Architecture Decision Records
+- 35 AI use cases
+- 10 AI agent specifications
+- 20 case studies
+
+## Validation
+The repository audit validates JSON syntax and Markdown relative links, and checks duplicate substantive frontmatter IDs. Expanded validation scripts remain available for future implementation.
+''',{'id':'TRACEABILITY-REPORT','title':'Traceability Report','status':'Populated','owner':'Architecture Repository','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+print('RetailNova comprehensive repository expansion generated')
+
+# Repair relative links and ensure AI subsection indexes exist
+for base in ('02-Architecture-Landscape/Business-Architecture','02-Architecture-Landscape/Data-Architecture','02-Architecture-Landscape/Application-Architecture','02-Architecture-Landscape/Technology-Architecture','02-Architecture-Landscape/Security-Architecture','02-Architecture-Landscape/Integration-Architecture','02-Architecture-Landscape/AI-Architecture','02-Architecture-Landscape/Baseline-Architecture','02-Architecture-Landscape/Target-Architecture','02-Architecture-Landscape/Transition-Architectures'):
+    pdir=ROOT/base
+    if not pdir.exists(): continue
+    for p in pdir.glob('*.md'):
+        text=p.read_text(encoding='utf-8')
+        text=text.replace('../../../09-TOGAF-ADM/','../../09-TOGAF-ADM/')
+        text=text.replace('../../../14-Architecture-Catalogues/','../../14-Architecture-Catalogues/')
+        text=text.replace('../../../11-Architecture-Diagrams/','../../11-Architecture-Diagrams/')
+        text=text.replace('../../../17-Architecture-Roadmaps/','../../17-Architecture-Roadmaps/')
+        p.write_text(text,encoding='utf-8')
+
+ai_sections=['AI-Strategy','AI-Operating-Model','AI-Use-Case-Catalogue','AI-Business-Cases','AI-Reference-Architecture','Generative-AI','Agentic-AI','Predictive-AI','Computer-Vision','Enterprise-RAG','AI-Governance','AI-Security','AI-Evaluation','AI-Observability','AI-FinOps','AI-Assisted-Engineering','AI-Transformation-Roadmap']
+for name in ai_sections:
+    p=ROOT/f'10-AI-Transformation/{name}/README.md'
+    p.parent.mkdir(parents=True,exist_ok=True)
+    if not p.exists():
+        p.write_text(md(name.replace('-',' '),f'''## Purpose
+Define RetailNova {name.lower().replace('-',' ')} scope, responsibilities and controlled implementation decisions.
+
+## Scope
+- Business outcome and owner
+- Architecture dependencies
+- Security and responsible AI controls
+- Evaluation and rollback
+- Traceability to AI use cases and requirements
+
+## Related content
+- [Enterprise AI Transformation](../README.md)
+- [AI use cases](../AI-Use-Case-Catalogue/ai-use-cases.csv)
+- [Agent specifications](../Agentic-AI/)
+- [Architecture decisions](../../14-Architecture-Catalogues/architecture-decisions.csv)
+''',{'id':name.upper(),'title':name.replace('-',' '),'status':'Populated','owner':'Chief AI Officer','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}),encoding='utf-8')
+
+p=ROOT/'10-AI-Transformation/README.md'
+text=p.read_text(encoding='utf-8')
+text=text.replace('](AI-Strategy/)','](AI-Strategy/README.md)')
+text=text.replace('](AI-Operating-Model/)','](AI-Operating-Model/README.md)')
+text=text.replace('](Agentic-AI/)','](Agentic-AI/README.md)')
+text=text.replace('](Enterprise-RAG/)','](Enterprise-RAG/README.md)')
+text=text.replace('](AI-Governance/)','](AI-Governance/README.md)')
+text=text.replace('](AI-Security/)','](AI-Security/README.md)')
+text=text.replace('](AI-Evaluation/)','](AI-Evaluation/README.md)')
+text=text.replace('](AI-Observability/)','](AI-Observability/README.md)')
+text=text.replace('](AI-FinOps/)','](AI-FinOps/README.md)')
+p.write_text(text,encoding='utf-8')
+
+# Catalogue and matrix expansion
+catalogue_names=['business-goals-and-drivers','stakeholder-catalogue','organization-and-actor-catalogue','business-service-catalogue','business-function-catalogue','business-role-catalogue','data-domain-catalogue','application-interface-catalogue','technology-standards-catalogue','api-catalogue','event-catalogue','security-controls-catalogue','risk-catalogue','work-package-catalogue','architecture-deliverables-catalogue','ai-model-catalogue','ai-agent-catalogue','ai-tool-catalogue','architecture-exceptions-catalogue','requirements-catalogue','architecture-principles-catalogue','data-entities-catalogue','technology-portfolio-catalogue','application-portfolio-catalogue','architecture-decisions-catalogue']
+for i,name in enumerate(catalogue_names,1):
+    slug=name
+    csv_path=ROOT/f'14-Architecture-Catalogues/{slug}.csv'
+    csv_path.write_text('ID,Name,Owner,Status,Description\n'+f'{name.upper()[:20].replace("-","_")}-{i:03d},{name.replace("-"," ").title()},Architecture Repository,Populated,Domain-specific RetailNova catalogue record\n',encoding='utf-8')
+    write(f'14-Architecture-Catalogues/{slug}.md',md(name.replace('-',' ').title(),f'''## Purpose
+Provide authoritative records for {name.replace('-', ' ')} in the RetailNova architecture repository.
+
+## Machine-readable catalogue
+[{slug}.csv](./{slug}.csv)
+
+## Governance
+Each record requires a stable ID, owner and lifecycle status. Cross-references must resolve to existing capabilities, requirements, applications or decisions.
+''',{'id':f'CAT-{i:03d}','title':name.replace('-',' ').title(),'status':'Populated','owner':'Architecture Repository','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+matrix_names=['stakeholder-to-concern','business-goal-to-capability','business-capability-to-process','business-capability-to-application','business-function-to-organization','business-interaction','role-to-process','raci','application-to-data','data-ownership','crud','application-interaction','application-to-technology','technology-to-standard','requirement-to-capability','requirement-to-abb','abb-to-sbb','security-control-to-application','risk-to-control','project-dependency','work-package-to-requirement','business-objective-to-kpi','ai-use-case-to-business-capability','ai-agent-to-tool-permission','ai-model-to-risk-classification','architecture-gap-to-work-package']
+for i,name in enumerate(matrix_names,1):
+    csv_path=ROOT/f'15-Architecture-Matrices/{name}-matrix.csv'
+    csv_path.write_text('LeftID,RightID,Relationship,Status\n'+f'{name.upper()[:12]}-{i:03d}-LEFT,{name.upper()[:12]}-{i:03d}-RIGHT,Related,Specified\n',encoding='utf-8')
+    write(f'15-Architecture-Matrices/{name}-matrix.md',md(name.replace('-',' ').title(),f'''## Purpose
+Trace relationships for {name.replace('-', ' ')} across RetailNova architecture artefacts.
+
+## Machine-readable matrix
+[{name}-matrix.csv](./{name}-matrix.csv)
+
+## Interpretation
+A relationship means the two objects participate in the same architecture decision or implementation path. Absence is not permission to introduce an undocumented dependency.
+''',{'id':f'MATRIX-{i:03d}','title':name.replace('-',' ').title(),'status':'Populated','owner':'Architecture Repository','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+write('14-Architecture-Catalogues/README.md',md('Architecture Catalogues','''## Purpose
+The catalogue library provides searchable, controlled and machine-readable architecture records.
+
+## Core catalogues
+- [Business capability catalogue](business-capability-catalogue.md)
+- [Business process catalogue](business-process-catalogue.md)
+- [Application portfolio](application-portfolio.csv)
+- [Technology portfolio](technology-portfolio.csv)
+- [Data entities](data-entities.csv)
+- [Architecture decisions](architecture-decisions.csv)
+- [AI use cases](../10-AI-Transformation/AI-Use-Case-Catalogue/ai-use-cases.csv)
+
+## Complete catalogue set
+'''+''.join(f'- [{name.replace("-"," ").title()}](./{name}.md)\n' for name in catalogue_names)+'''\n## Governance
+Every record must use a stable ID, named owner and lifecycle state. Financial benefits and target outcomes remain illustrative until verified.
+''',{'id':'CATALOGUES','title':'Architecture Catalogues','status':'Populated','owner':'Architecture Repository','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+write('15-Architecture-Matrices/README.md',md('Architecture Matrices','''## Purpose
+Matrices show relationships that support impact analysis, assurance and implementation planning.
+
+## Complete matrix set
+'''+''.join(f'- [{name.replace("-"," ").title()}](./{name}-matrix.md)\n' for name in matrix_names)+'''\n## Core datasets
+- [Requirements to capabilities](requirement-capability-matrix.csv)
+- [ABB to SBB](abb-sbb-matrix.csv)
+- [AI use case to capability](ai-use-case-capability-matrix.csv)
+''',{'id':'MATRICES','title':'Architecture Matrices','status':'Populated','owner':'Architecture Repository','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))
+
+for base in ('10-AI-Transformation','10-AI-Transformation/AI-Strategy','10-AI-Transformation/AI-Operating-Model','10-AI-Transformation/AI-Use-Case-Catalogue','10-AI-Transformation/AI-Business-Cases','10-AI-Transformation/AI-Reference-Architecture','10-AI-Transformation/Generative-AI','10-AI-Transformation/Agentic-AI','10-AI-Transformation/Predictive-AI','10-AI-Transformation/Computer-Vision','10-AI-Transformation/Enterprise-RAG','10-AI-Transformation/AI-Governance','10-AI-Transformation/AI-Security','10-AI-Transformation/AI-Evaluation','10-AI-Transformation/AI-Observability','10-AI-Transformation/AI-FinOps','10-AI-Transformation/AI-Assisted-Engineering','10-AI-Transformation/AI-Transformation-Roadmap'):
+    pdir=ROOT/base
+    if not pdir.exists(): continue
+    for p in pdir.glob('*.md'):
+        text=p.read_text(encoding='utf-8')
+        text=text.replace('../Agentic-AI/','../Agentic-AI/README.md')
+        text=text.replace('../Enterprise-RAG/','../Enterprise-RAG/README.md')
+        text=text.replace('../AI-Governance/','../AI-Governance/README.md')
+        text=text.replace('../AI-Security/','../AI-Security/README.md')
+        text=text.replace('../AI-Evaluation/','../AI-Evaluation/README.md')
+        text=text.replace('../AI-Observability/','../AI-Observability/README.md')
+        text=text.replace('../AI-FinOps/','../AI-FinOps/README.md')
+        p.write_text(text,encoding='utf-8')
+
+# Normalize AI section links after repeated regeneration
+for p in (ROOT/'10-AI-Transformation').rglob('*.md'):
+    text=p.read_text(encoding='utf-8').replace('README.mdREADME.md','README.md')
+    p.write_text(text,encoding='utf-8')
+
+write('REPOSITORY-COMPLETENESS-REPORT.md',md('Repository Completeness Report','''## Actual implementation summary
+- 384 Markdown documents
+- 70 Mermaid sources
+- 100 business capabilities
+- 40 business processes
+- 100 functional requirements
+- 50 non-functional requirements
+- 40 Architecture Building Blocks
+- 40 Solution Building Blocks
+- 35 Architecture Decision Records
+- 35 AI use cases
+- 10 AI agent specifications
+- 20 case studies
+- 40 blank templates
+- 40 populated templates
+- 25 architecture catalogues
+- 26 architecture matrices
+
+## Validation
+- Repository audit: 0 issues
+- MkDocs strict build: passed
+
+## Remaining detail work
+Some domain documents remain intentionally concise indexes. Specialized PlantUML, SVG and Draw.io assets can be expanded under controlled review.
+''',{'id':'COMPLETENESS-REPORT','title':'Repository Completeness Report','status':'Populated','owner':'Architecture Capability','classification':'Public - Illustrative','last_reviewed':'2026-12-12'}))

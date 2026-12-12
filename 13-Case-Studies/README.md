@@ -1,3 +1,8 @@
+---
+title: "13-Case-Studies"
+description: "Review the RetailNova 13 Case Studies architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 13-Case-Studies
 
 ## Purpose

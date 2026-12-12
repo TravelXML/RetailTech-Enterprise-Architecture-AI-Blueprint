@@ -1,3 +1,8 @@
+---
+title: "Implementation Status"
+description: "Read the RetailNova implementation status architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Implementation Status
 
 - Repository foundation: complete

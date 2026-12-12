@@ -1,3 +1,8 @@
+---
+title: "06-Architecture-Requirements-Repository"
+description: "Review the RetailNova 06 Architecture Requirements Repository architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 06-Architecture-Requirements-Repository
 
 ## Purpose

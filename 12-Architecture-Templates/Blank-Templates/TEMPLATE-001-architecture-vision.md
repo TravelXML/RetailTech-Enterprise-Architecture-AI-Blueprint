@@ -8,16 +8,35 @@ last_reviewed: "2026-12-12"---
 
 # Architecture Vision Template
 
-> Replace the sample prompts below; do not leave placeholder text in a submitted artefact.
-
 ## Purpose
-Document purpose and audience.
+Document the purpose and intended decision audience for this architecture artefact.
 
 ## Scope and context
-Describe the architectural concern, boundary and assumptions.
+- Business scope:
+- Architecture domain:
+- Systems and organizational boundaries:
+- Stakeholders:
+- Assumptions:
 
-## Decisions and evidence
-Record choices, alternatives, rationale, risks and relationships.
+## Architecture content
+Record the relevant baseline, target, constraints, options, decisions and residual risks.
 
-## Approval
-Owner, reviewers and decision date.
+## Relationships
+- Business objectives:
+- Business capabilities:
+- Requirements:
+- Architecture Building Blocks:
+- Solution Building Blocks:
+- Applications and technologies:
+- Architecture decisions:
+- Work packages:
+
+## Governance and acceptance
+- Owner:
+- Reviewers:
+- Decision date:
+- Approval status:
+- Review date:
+- Outstanding decision owner:
+- Resolution criteria:
+

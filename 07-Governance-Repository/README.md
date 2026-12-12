@@ -1,3 +1,8 @@
+---
+title: "07-Governance-Repository"
+description: "Review the RetailNova 07 Governance Repository architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 07-Governance-Repository
 
 ## Purpose

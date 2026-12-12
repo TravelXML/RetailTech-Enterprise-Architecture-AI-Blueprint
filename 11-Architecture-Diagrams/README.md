@@ -1,3 +1,8 @@
+---
+title: "11-Architecture-Diagrams"
+description: "Review the RetailNova 11 Architecture Diagrams architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 11-Architecture-Diagrams
 
 ## Purpose

@@ -1,6 +1,17 @@
 site_name: RetailNova Enterprise Architecture & AI Blueprint
+site_url: https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/
+site_description: A practical TOGAF 10 enterprise architecture blueprint for omnichannel retail and enterprise AI transformation.
+site_author: UltimateSystemDesign
+repo_url: https://github.com/TravelXML/RetailTech-Enterprise-Architecture-AI-Blueprint
+repo_name: TravelXML/RetailTech-Enterprise-Architecture-AI-Blueprint
+edit_uri: edit/main/
+copyright: Copyright 2026 UltimateSystemDesign - Fictional RetailNova architecture reference
+
 theme:
   name: material
+  custom_dir: docs/overrides
+  logo: assets/ultimatesystemdesign-logo.svg
+  favicon: assets/ultimatesystemdesign-logo.svg
   palette:
     - scheme: default
       primary: orange
@@ -12,9 +23,19 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.top
+    - navigation.path
+    - navigation.instant
     - search.suggest
+    - search.highlight
     - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search:
+      separator: '[\s\-_,:!=\[\]()\\/]+(?u)'
+
 markdown_extensions:
+  - meta
   - attr_list
   - md_in_html
   - pymdownx.superfences
@@ -23,16 +44,56 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - tables
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/TravelXML/RetailTech-Enterprise-Architecture-AI-Blueprint
+      name: RetailNova repository on GitHub
+  generator: false
+
 nav:
   - Home: README.md
-  - Enterprise Context: 00-Enterprise-Context/README.md
-  - TOGAF ADM: 09-TOGAF-ADM/README.md
-  - AI Transformation: 10-AI-Transformation/README.md
-  - Catalogues: 14-Architecture-Catalogues/README.md
-  - Matrices: 15-Architecture-Matrices/README.md
+  - Enterprise Context:
+      - Overview: 00-Enterprise-Context/README.md
+      - Enterprise Profile: 00-Enterprise-Context/Enterprise-Profile/retailnova-profile.md
+      - Strategic Objectives: 00-Enterprise-Context/Business-Strategy/strategic-objectives.md
+      - Business Model: 00-Enterprise-Context/Business-Model/business-model-canvas.md
+  - Architecture Repository:
+      - Metamodel: 01-Architecture-Metamodel/README.md
+      - Architecture Landscape: 02-Architecture-Landscape/README.md
+      - Reference Library: 03-Reference-Library/README.md
+      - Standards Library: 04-Standards-Library/README.md
+      - Solutions: 05-Solutions-Landscape/README.md
+      - Requirements: 06-Architecture-Requirements-Repository/README.md
+      - Governance: 07-Governance-Repository/README.md
+      - Architecture Capability: 08-Architecture-Capability/README.md
+  - TOGAF ADM:
+      - Overview: 09-TOGAF-ADM/README.md
+      - Preliminary: 09-TOGAF-ADM/Preliminary-Phase/README.md
+      - Architecture Vision: 09-TOGAF-ADM/Phase-A-Architecture-Vision/README.md
+      - Business Architecture: 09-TOGAF-ADM/Phase-B-Business-Architecture/README.md
+      - Information Systems: 09-TOGAF-ADM/Phase-C-Information-Systems-Architecture/README.md
+      - Technology Architecture: 09-TOGAF-ADM/Phase-D-Technology-Architecture/README.md
+      - Opportunities and Solutions: 09-TOGAF-ADM/Phase-E-Opportunities-and-Solutions/README.md
+      - Migration Planning: 09-TOGAF-ADM/Phase-F-Migration-Planning/README.md
+      - Implementation Governance: 09-TOGAF-ADM/Phase-G-Implementation-Governance/README.md
+      - Change Management: 09-TOGAF-ADM/Phase-H-Architecture-Change-Management/README.md
+      - Requirements Management: 09-TOGAF-ADM/Requirements-Management/README.md
+  - AI Transformation:
+      - Overview: 10-AI-Transformation/README.md
+      - AI Use Cases: 10-AI-Transformation/AI-Use-Case-Catalogue/ai-use-cases.csv
+      - Agentic AI: 10-AI-Transformation/Agentic-AI/README.md
+      - Enterprise RAG: 10-AI-Transformation/Enterprise-RAG/README.md
+      - AI Governance: 10-AI-Transformation/AI-Governance/README.md
+      - AI Security: 10-AI-Transformation/AI-Security/README.md
+  - Catalogues and Matrices:
+      - Catalogues: 14-Architecture-Catalogues/README.md
+      - Matrices: 15-Architecture-Matrices/README.md
   - Diagrams: 11-Architecture-Diagrams/README.md
   - Templates: 12-Architecture-Templates/Template-Index/README.md
-  - Roadmap: 17-Architecture-Roadmaps/README.md
+  - Transformation Roadmap: 17-Architecture-Roadmaps/README.md
   - Case Studies: 13-Case-Studies/README.md
+
 docs_dir: docs
 site_dir: site

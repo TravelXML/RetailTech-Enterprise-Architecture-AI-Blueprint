@@ -1,3 +1,8 @@
+---
+title: "Business Process Catalogue"
+description: "Read the RetailNova business process catalogue architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Business Process Catalogue
 
 Authoritative machine-readable catalogue: [business-process-catalogue.csv](business-process-catalogue.csv).

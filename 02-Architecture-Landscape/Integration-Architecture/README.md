@@ -1,0 +1,19 @@
+---
+id: "Integration-Architecture"
+title: "Integration Architecture"
+status: "Target"
+owner: "Architecture Domain Owner"
+classification: "Public - Illustrative"
+last_reviewed: "2026-12-12"---
+
+# Integration Architecture
+
+REST APIs support request-response interactions and event streaming provides resilient asynchronous state propagation.
+
+## Constraints and limitations
+This is an illustrative architecture objective. It does not claim achieved production performance or certification.
+
+## Related artefacts
+- [TOGAF ADM](../../09-TOGAF-ADM/README.md)
+- [Architecture decisions](../../14-Architecture-Catalogues/architecture-decisions.csv)
+- [Diagram library](../../11-Architecture-Diagrams/README.md)

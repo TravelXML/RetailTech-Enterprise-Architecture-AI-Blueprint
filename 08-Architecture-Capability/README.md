@@ -1,3 +1,8 @@
+---
+title: "08-Architecture-Capability"
+description: "Review the RetailNova 08 Architecture Capability architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 08-Architecture-Capability
 
 ## Purpose

@@ -1,3 +1,8 @@
+---
+title: "20-Architecture-Quality-Assurance"
+description: "Review the RetailNova 20 Architecture Quality Assurance architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 20-Architecture-Quality-Assurance
 
 ## Purpose

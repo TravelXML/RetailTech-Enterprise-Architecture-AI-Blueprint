@@ -1,3 +1,8 @@
+---
+title: "03-Reference-Library"
+description: "Review the RetailNova 03 Reference Library architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 03-Reference-Library
 
 ## Purpose

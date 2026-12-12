@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/sitemap.xml

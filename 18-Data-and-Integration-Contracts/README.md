@@ -1,3 +1,8 @@
+---
+title: "18-Data-and-Integration-Contracts"
+description: "Review the RetailNova 18 Data and Integration Contracts architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 18-Data-and-Integration-Contracts
 
 ## Purpose

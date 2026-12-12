@@ -1,3 +1,8 @@
+---
+title: "Known Limitations"
+description: "Read the RetailNova known limitations architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Known Limitations
 
 - RetailNova and all figures are fictional.

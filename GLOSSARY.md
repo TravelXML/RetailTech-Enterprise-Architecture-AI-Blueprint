@@ -1,3 +1,8 @@
+---
+title: "Glossary"
+description: "Read the RetailNova glossary architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Glossary
 
 - **ABB**: Architecture Building Block; a reusable architectural capability or specification.

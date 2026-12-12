@@ -1,3 +1,8 @@
+---
+title: "Validation Report"
+description: "Read the RetailNova validation report architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # Validation Report
 
 Run `make validate` after the latest change. This report intentionally does not claim a pass unless the validator has been executed.

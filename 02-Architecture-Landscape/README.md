@@ -1,3 +1,8 @@
+---
+title: "02-Architecture-Landscape"
+description: "Review the RetailNova 02 Architecture Landscape architecture repository section, including scope, artefacts, relationships and navigation."
+---
+
 # 02-Architecture-Landscape
 
 ## Purpose

@@ -1,6 +1,17 @@
+---
+id: "TEMPLATE-INDEX"
+title: "Architecture Template Index"
+status: "Populated"
+owner: "Architecture Capability"
+classification: "Public - Illustrative"
+last_reviewed: "2026-12-12"---
+
 # Architecture Template Index
 
-| # | Template | Blank | Populated |
+## Purpose
+The index separates reusable blank templates from populated RetailNova examples. The Blank column provides an implementation structure, while the RetailNova column demonstrates how that structure is applied.
+
+| # | Template | Blank | RetailNova example |
 |---:|---|---|---|
 | 1 | Architecture Vision | [Blank](../Blank-Templates/TEMPLATE-001-architecture-vision.md) | [RetailNova](../Populated-Examples/POP-001-architecture-vision.md) |
 | 2 | Architecture Definition Document | [Blank](../Blank-Templates/TEMPLATE-002-architecture-definition-document.md) | [RetailNova](../Populated-Examples/POP-002-architecture-definition-document.md) |
@@ -42,3 +53,7 @@
 | 38 | AI Model Card | [Blank](../Blank-Templates/TEMPLATE-038-ai-model-card.md) | [RetailNova](../Populated-Examples/POP-038-ai-model-card.md) |
 | 39 | AI Agent Specification | [Blank](../Blank-Templates/TEMPLATE-039-ai-agent-specification.md) | [RetailNova](../Populated-Examples/POP-039-ai-agent-specification.md) |
 | 40 | AI Tool Specification | [Blank](../Blank-Templates/TEMPLATE-040-ai-tool-specification.md) | [RetailNova](../Populated-Examples/POP-040-ai-tool-specification.md) |
+
+## Usage
+Use the blank template as an editable submission structure. Use the RetailNova example to understand expected context, traceability and approval evidence. Populated examples remain fictional and do not claim achieved implementation results.
+

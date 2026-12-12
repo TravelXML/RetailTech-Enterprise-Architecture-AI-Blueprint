@@ -1,3 +1,8 @@
+---
+title: "RetailNova Enterprise Profile"
+description: "Read the RetailNova retailnova enterprise profile architecture artefact for an omnichannel retail enterprise transformation."
+---
+
 # RetailNova Enterprise Profile
 
 - **Name:** RetailNova (fictional)
