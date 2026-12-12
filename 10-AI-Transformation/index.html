@@ -72,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#10-ai-transformation" class="md-skip">
+        <a href="#enterprise-ai-transformation" class="md-skip">
           Skip to content
         </a>
       
@@ -508,36 +508,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#purpose" class="md-nav__link">
+  <a href="#enterprise-ai-vision" class="md-nav__link">
     <span class="md-ellipsis">
-      Purpose
+      Enterprise AI vision
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#scope" class="md-nav__link">
+  <a href="#operating-principles" class="md-nav__link">
     <span class="md-ellipsis">
-      Scope
+      Operating principles
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#usage" class="md-nav__link">
+  <a href="#enterprise-ai-platform" class="md-nav__link">
     <span class="md-ellipsis">
-      Usage
+      Enterprise AI platform
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#related-components" class="md-nav__link">
+  <a href="#35-use-cases" class="md-nav__link">
     <span class="md-ellipsis">
-      Related components
+      35 use cases
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agent-control-boundary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent control boundary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#programme-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Programme areas
     </span>
   </a>
   
@@ -698,36 +716,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#purpose" class="md-nav__link">
+  <a href="#enterprise-ai-vision" class="md-nav__link">
     <span class="md-ellipsis">
-      Purpose
+      Enterprise AI vision
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#scope" class="md-nav__link">
+  <a href="#operating-principles" class="md-nav__link">
     <span class="md-ellipsis">
-      Scope
+      Operating principles
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#usage" class="md-nav__link">
+  <a href="#enterprise-ai-platform" class="md-nav__link">
     <span class="md-ellipsis">
-      Usage
+      Enterprise AI platform
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#related-components" class="md-nav__link">
+  <a href="#35-use-cases" class="md-nav__link">
     <span class="md-ellipsis">
-      Related components
+      35 use cases
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agent-control-boundary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent control boundary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#programme-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Programme areas
     </span>
   </a>
   
@@ -748,18 +784,50 @@
                   
 
 
-<h1 id="10-ai-transformation">10-AI-Transformation</h1>
-<h2 id="purpose">Purpose</h2>
-<p>Enterprise AI programme.</p>
-<h2 id="scope">Scope</h2>
-<p>Authoritative files and populated examples relevant to this repository component.</p>
-<h2 id="usage">Usage</h2>
-<p>Follow repository metadata, identifier, and relative-link conventions. Run validation after changes.</p>
-<h2 id="related-components">Related components</h2>
+<hr />
+<p>id: "AI-PROGRAMME"
+title: "Enterprise AI Transformation"
+status: "Populated"
+owner: "Chief AI Officer"
+classification: "Public - Illustrative"
+last_reviewed: "2026-12-12"---</p>
+<h1 id="enterprise-ai-transformation">Enterprise AI Transformation</h1>
+<h2 id="enterprise-ai-vision">Enterprise AI vision</h2>
+<p>Use governed AI to improve retail customer, merchandise, supply, operations and engineering decisions while preventing uncontrolled execution of financial or business-critical actions.</p>
+<h2 id="operating-principles">Operating principles</h2>
 <ul>
-<li><a href="../00-Enterprise-Context/">Enterprise context</a></li>
-<li><a href="../14-Architecture-Catalogues/">Catalogues</a></li>
-<li><a href="../09-TOGAF-ADM/">TOGAF ADM</a></li>
+<li>AI recommendations are distinct from authorized execution.</li>
+<li>Deterministic policy checks remain outside the LLM.</li>
+<li>Financial and inventory actions require human approval.</li>
+<li>Each use case has a model owner, risk assessment, evaluation plan and rollback.</li>
+<li>Cost, latency, accuracy and safety are measured continuously.</li>
+</ul>
+<h2 id="enterprise-ai-platform">Enterprise AI platform</h2>
+<ul>
+<li>Model gateway and provider abstraction</li>
+<li>Model, prompt and tool registries</li>
+<li>Embedding services and vector retrieval</li>
+<li>RAG and feature store</li>
+<li>Model serving and agent orchestration</li>
+<li>MCP and workflow orchestration</li>
+<li>Policy enforcement and human approval</li>
+<li>Evaluation, observability and FinOps</li>
+</ul>
+<h2 id="35-use-cases">35 use cases</h2>
+<p><a href="AI-Use-Case-Catalogue/ai-use-cases.csv">AI use case catalogue</a></p>
+<h2 id="agent-control-boundary">Agent control boundary</h2>
+<p>Agents may retrieve information, summarize results and recommend actions. They may not independently change price, approve payment, issue refund, alter inventory or execute procurement. Deterministic services perform policy validation and authorized state modification.</p>
+<h2 id="programme-areas">Programme areas</h2>
+<ul>
+<li><a href="AI-Strategy/">AI Strategy</a></li>
+<li><a href="AI-Operating-Model/">AI Operating Model</a></li>
+<li><a href="Agentic-AI/">Agentic AI</a></li>
+<li><a href="Enterprise-RAG/">Enterprise RAG</a></li>
+<li><a href="AI-Governance/">AI Governance</a></li>
+<li><a href="AI-Security/">AI Security</a></li>
+<li><a href="AI-Evaluation/">AI Evaluation</a></li>
+<li><a href="AI-Observability/">AI Observability</a></li>
+<li><a href="AI-FinOps/">AI FinOps</a></li>
 </ul>
 
 

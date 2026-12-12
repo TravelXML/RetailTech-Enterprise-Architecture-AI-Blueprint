@@ -1,0 +1,11 @@
+ID,Name,Target,Measurement,Owner,Status
+NFR-TARGET-001,RetailNova critical service objective,99.99% store checkout availability,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-002,RetailNova critical service objective,99.95% eCommerce availability,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-003,RetailNova critical service objective,Product search p95 below 200 ms,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-004,RetailNova critical service objective,Inventory lookup p95 below 150 ms,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-005,RetailNova critical service objective,Inventory event propagation p99 below 5 seconds,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-006,RetailNova critical service objective,Peak order intake 500 orders/second,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-007,RetailNova critical service objective,Critical commerce RTO 15 minutes,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-008,RetailNova critical service objective,Critical commerce RPO 1 minute,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-009,RetailNova critical service objective,Zero duplicate payment captures,Service boundary telemetry or controlled test,Solution Architecture,Approved
+NFR-TARGET-010,RetailNova critical service objective,Policy-validated and auditable AI financial actions,Service boundary telemetry or controlled test,Solution Architecture,Approved

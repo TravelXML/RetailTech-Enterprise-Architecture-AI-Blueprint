@@ -625,27 +625,45 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#architectural-content" class="md-nav__link">
+  <a href="#scope" class="md-nav__link">
     <span class="md-ellipsis">
-      Architectural content
+      Scope
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#relationships" class="md-nav__link">
+  <a href="#populated-architecture-content" class="md-nav__link">
     <span class="md-ellipsis">
-      Relationships
+      Populated architecture content
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#outcome" class="md-nav__link">
+  <a href="#acceptance-criteria" class="md-nav__link">
     <span class="md-ellipsis">
-      Outcome
+      Acceptance criteria
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#retailnova-relationships" class="md-nav__link">
+    <span class="md-ellipsis">
+      RetailNova relationships
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approval" class="md-nav__link">
+    <span class="md-ellipsis">
+      Approval
     </span>
   </a>
   
@@ -675,13 +693,38 @@ classification: "Public - Illustrative"
 last_reviewed: "2026-12-12"---</p>
 <h1 id="ai-use-case-assessment-retailnova-example">AI Use Case Assessment - RetailNova Example</h1>
 <h2 id="retailnova-context">RetailNova context</h2>
-<p>This example applies ai use case assessment to omnichannel retail operations across 12 countries and 1,200 stores.</p>
-<h2 id="architectural-content">Architectural content</h2>
-<p>The artefact records a scoped decision, its owners, dependencies, relevant requirements and measurable acceptance criteria.</p>
-<h2 id="relationships">Relationships</h2>
-<p>Related capability: <a href="../../../14-Architecture-Catalogues/business-capabilities.csv">CAP-001</a>; related requirement: <a href="../../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv">REQ-001</a>.</p>
-<h2 id="outcome">Outcome</h2>
-<p>The architecture is reviewable, traceable and suitable for implementation governance.</p>
+<p>RetailNova operates 1,200 stores across 12 countries, processes 350,000 daily orders and targets a peak of 1 million orders per day. The architecture must balance customer convenience, inventory accuracy, controlled financial actions and governed AI use.</p>
+<h2 id="scope">Scope</h2>
+<p>This example documents ai use case assessment for the omnichannel retail modernization programme. It uses the 36-month target roadmap and distinguishes illustrative design objectives from achieved production results.</p>
+<h2 id="populated-architecture-content">Populated architecture content</h2>
+<ul>
+<li>Problem: fragmented baseline capabilities limit real-time visibility and consistent governance.</li>
+<li>Target: modular, API-first, event-driven services with domain ownership and auditable decisions.</li>
+<li>Critical dependencies: identity, enterprise data governance, inventory consistency, cloud landing zone and observability.</li>
+<li>Security: least privilege, Zero Trust controls, encryption and separation of duties.</li>
+<li>AI control: recommendations require deterministic policy and human approval for business-critical actions.</li>
+</ul>
+<h2 id="acceptance-criteria">Acceptance criteria</h2>
+<ul>
+<li>Named owner and reviewer approve scope.</li>
+<li>Capabilities and requirements have bidirectional traceability.</li>
+<li>Material risks have owners and mitigations.</li>
+<li>Implementation evidence supports Architecture Review Board conformance.</li>
+<li>Target metrics are measurable and remain labelled as illustrative until verified.</li>
+</ul>
+<h2 id="retailnova-relationships">RetailNova relationships</h2>
+<ul>
+<li><a href="../../../00-Enterprise-Context/Business-Strategy/strategic-objectives/">RetailNova strategic objectives</a></li>
+<li><a href="../../../14-Architecture-Catalogues/business-capabilities.csv">Business capabilities</a></li>
+<li><a href="../../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv">Requirements</a></li>
+<li><a href="../../../05-Solutions-Landscape/Architecture-Building-Blocks/abb-catalogue.csv">ABBs</a></li>
+<li><a href="../../../05-Solutions-Landscape/Solution-Building-Blocks/sbb-catalogue.csv">SBBs</a></li>
+</ul>
+<h2 id="approval">Approval</h2>
+<p>Architecture owner: Chief Enterprise Architect
+Review owner: Architecture Review Board
+Status: Populated RetailNova example
+Review date: 2026-12-12</p>
 
 
 

@@ -616,9 +616,18 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#purpose-and-objectives" class="md-nav__link">
+  <a href="#purpose" class="md-nav__link">
     <span class="md-ellipsis">
-      Purpose and objectives
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#business-context" class="md-nav__link">
+    <span class="md-ellipsis">
+      Business context
     </span>
   </a>
   
@@ -634,9 +643,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#inputs-and-activities" class="md-nav__link">
+  <a href="#inputs" class="md-nav__link">
     <span class="md-ellipsis">
-      Inputs and activities
+      Inputs
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#activities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Activities
     </span>
   </a>
   
@@ -652,9 +670,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#governance-checkpoint" class="md-nav__link">
+  <a href="#governance-checkpoints" class="md-nav__link">
     <span class="md-ellipsis">
-      Governance checkpoint
+      Governance checkpoints
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#risks-and-dependencies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Risks and dependencies
     </span>
   </a>
   
@@ -692,22 +719,52 @@ owner: "Chief Enterprise Architect"
 classification: "Public - Illustrative"
 last_reviewed: "2026-12-12"---</p>
 <h1 id="phase-b-business-architecture">Phase B Business Architecture</h1>
-<h2 id="purpose-and-objectives">Purpose and objectives</h2>
-<p>Apply this ADM phase to RetailNova with an explicit business outcome, traceable decisions and controlled implementation.</p>
+<h2 id="purpose">Purpose</h2>
+<p>Define how RetailNova operations and capabilities change.</p>
+<h2 id="business-context">Business context</h2>
+<p>RetailNova is transforming fragmented commerce, inventory, fulfilment and AI capabilities across 12 countries and 1,200 stores while preserving store and payment continuity.</p>
 <h2 id="entry-criteria">Entry criteria</h2>
 <ul>
-<li>Approved scope and stakeholders</li>
-<li>Available enterprise context</li>
-<li>Initial requirements and known constraints</li>
+<li>Approved scope and named stakeholders</li>
+<li>Enterprise assumptions and baseline evidence</li>
+<li>Known constraints, risks and dependencies</li>
+<li>Authority to access relevant architecture records</li>
 </ul>
-<h2 id="inputs-and-activities">Inputs and activities</h2>
-<p>Use the authoritative catalogues, baseline/target documents, standards and ADRs. Run architecture review, identify gaps and record decisions.</p>
+<h2 id="inputs">Inputs</h2>
+<ul>
+<li><a href="../../00-Enterprise-Context/Enterprise-Profile/retailnova-profile/">Enterprise profile</a></li>
+<li><a href="../../00-Enterprise-Context/Business-Strategy/strategic-objectives/">Strategic objectives</a></li>
+<li><a href="../../14-Architecture-Catalogues/business-capabilities.csv">Business capabilities</a></li>
+<li><a href="../../06-Architecture-Requirements-Repository/Requirements-Traceability/requirements-catalogue.csv">Requirements</a></li>
+<li><a href="../../14-Architecture-Catalogues/architecture-decisions.csv">ADRs</a></li>
+</ul>
+<h2 id="activities">Activities</h2>
+<ol>
+<li>Confirm scope and stakeholders.</li>
+<li>Gather baseline and target evidence.</li>
+<li>Analyze gaps, risks and dependencies.</li>
+<li>Develop and review candidate decisions.</li>
+<li>Record approvals, exceptions and follow-up actions.</li>
+<li>Update requirements and work-package traceability.</li>
+</ol>
 <h2 id="deliverables">Deliverables</h2>
-<p>Phase deliverables are linked to the repository artefacts and are not duplicated in an independent copy.</p>
-<h2 id="governance-checkpoint">Governance checkpoint</h2>
-<p>Architecture Review Board review is required when scope, cost, risk or regulated operations change.</p>
+<p>Baseline and target business architectures, capabilities, processes and gap analysis</p>
+<h2 id="governance-checkpoints">Governance checkpoints</h2>
+<ul>
+<li>Architecture scope review</li>
+<li>Domain review</li>
+<li>Architecture Review Board approval for material cost, risk or scope change</li>
+<li>Security and AI governance review where applicable</li>
+</ul>
+<h2 id="risks-and-dependencies">Risks and dependencies</h2>
+<p>Legacy coexistence, data quality, identity migration, regulated data movement, cloud availability, capacity and stakeholder adoption are active dependencies.</p>
 <h2 id="exit-criteria">Exit criteria</h2>
-<p>Stakeholder approval, no unresolved critical exception, and traceability to requirements and work packages.</p>
+<ul>
+<li>Approved outcomes and stakeholder ownership</li>
+<li>No unresolved critical risk or a valid architecture exception</li>
+<li>Traceability to requirements and work packages</li>
+<li>Updated baseline, target and transition evidence</li>
+</ul>
 
 
 
