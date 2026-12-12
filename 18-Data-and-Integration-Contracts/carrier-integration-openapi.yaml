@@ -1,0 +1,38 @@
+openapi: 3.0.3
+info:
+  title: RetailNova illustrative Carrier Integration API
+  version: 1.0.0
+paths:
+  /shipments:
+    post:
+      operationId: createShipment
+      summary: Create or return an idempotent carrier shipment
+      parameters:
+        - name: Idempotency-Key
+          in: header
+          required: true
+          schema:
+            type: string
+      responses:
+        "201":
+          description: Shipment created
+        "200":
+          description: Existing shipment returned
+        "409":
+          description: Conflicting shipment request
+        "502":
+          description: External carrier provider unavailable
+  /shipments/{shipmentId}/cancel:
+    post:
+      operationId: cancelShipment
+      parameters:
+        - name: shipmentId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Cancellation accepted
+        "409":
+          description: Shipment cannot be cancelled

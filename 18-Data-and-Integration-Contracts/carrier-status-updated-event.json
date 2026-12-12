@@ -1,0 +1,15 @@
+{
+  "eventType": "CarrierStatusUpdated",
+  "eventVersion": "1.0",
+  "eventId": "evt-synthetic-carrier-0001",
+  "correlationId": "corr-synthetic-shipment-0001",
+  "occurredAt": "2026-12-12T11:30:00Z",
+  "shipmentId": "SHIP-SYN-0001",
+  "carrierId": "CAR-003",
+  "providerShipmentId": "PROVIDER-SYN-0001",
+  "trackingNumber": "TRACK-SYN-0001",
+  "normalizedStatus": "IN_TRANSIT",
+  "providerStatus": "In transit - provider status",
+  "location": "Bengaluru Hub",
+  "attemptCount": 1
+}

@@ -18,6 +18,8 @@
         <link rel="prev" href="../13-Case-Studies/">
       
       
+        <link rel="next" href="../02-Architecture-Landscape/Integration-Architecture/carrier-integration/">
+      
       
       <link rel="icon" href="../assets/ultimatesystemdesign-logo.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.44">
@@ -423,6 +425,40 @@
     
   
   Master Implementation Record
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../02-Architecture-Landscape/Integration-Architecture/carrier-integration/" class="md-tabs__link">
+        
+  
+    
+  
+  Carrier Integration
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../14-Architecture-Catalogues/carrier-provider-catalogue/" class="md-tabs__link">
+        
+  
+    
+  
+  Carrier Providers
 
       </a>
     </li>
@@ -2105,9 +2141,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#34-sample-data" class="md-nav__link">
+  <a href="#34-carrier-and-supply-chain-integration" class="md-nav__link">
     <span class="md-ellipsis">
-      34. Sample Data
+      34. Carrier and Supply Chain Integration
     </span>
   </a>
   
@@ -2117,6 +2153,60 @@
   
 </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-Architecture-Landscape/Integration-Architecture/carrier-integration/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Carrier Integration
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Target"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../14-Architecture-Catalogues/carrier-provider-catalogue/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Carrier Providers
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Populated"></span>
+  
+
+  
+
+      </a>
     </li>
   
 
@@ -2706,9 +2796,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#34-sample-data" class="md-nav__link">
+  <a href="#34-carrier-and-supply-chain-integration" class="md-nav__link">
     <span class="md-ellipsis">
-      34. Sample Data
+      34. Carrier and Supply Chain Integration
     </span>
   </a>
   
@@ -2921,7 +3011,8 @@
 <p>Architecture decisions document alternatives, cost, limitations, migration risk and dependencies.</p>
 <h2 id="10-integration-architecture">10. Integration Architecture</h2>
 <p>Supports REST, GraphQL where justified, webhooks, event streaming, queues, batch, CDC and ERP or partner integrations. Patterns include saga, transactional outbox, idempotent consumer, CQRS, event sourcing, circuit breaker, exponential retry, DLQ, bulkhead, API composition, anti-corruption, strangler fig, backpressure, cache-aside and schema evolution.</p>
-<p>Events include ProductCreated, PriceChanged, InventoryUpdated, InventoryReserved, InventoryReservationExpired, OrderCreated, OrderConfirmed, PaymentAuthorized, PaymentCaptured, ShipmentCreated, OrderDelivered, ReturnRequested, RefundCompleted and SellerSettlementCompleted.</p>
+<p>Carrier integrations use a vendor-neutral TMS and Carrier Integration Layer. Shipway and Shiprocket may be evaluated as shipping aggregation adapters for supported regions, but neither should own RetailNova order or shipment master data. Direct carriers and aggregator adapters share normalized label, tracking, pickup, exception and proof-of-delivery contracts.</p>
+<p>See <a href="../02-Architecture-Landscape/Integration-Architecture/carrier-integration/">Carrier and Shipping Aggregator Integration</a> and <a href="../14-Architecture-Catalogues/carrier-provider-catalogue/">Carrier Provider Catalogue</a>.</p>
 <h2 id="11-security-architecture">11. Security Architecture</h2>
 <p>Creates Zero Trust controls for customer, employee, supplier and seller identities; RBAC and ABAC; privileged access; network, API, application, data, container, store, POS, payment and AI security; fraud, monitoring, incident response, supply-chain security and dependency security.</p>
 <p>Framework applicability includes PCI DSS, ISO 27001, GDPR, India's Digital Personal Data Protection Act, SOC 2, OWASP, NIST CSF, NIST AI RMF, ISO/IEC 42001 and relevant accessibility standards. RetailNova references frameworks but does not claim certification or compliance.</p>
@@ -3078,11 +3169,8 @@
 <li><a href="../KNOWN-LIMITATIONS/">Known Limitations</a></li>
 <li><a href="../IMPLEMENTATION-STATUS/">Implementation Status</a></li>
 </ul>
-<h2 id="34-sample-data">34. Sample Data</h2>
-<p>Synthetic CSV and JSON datasets are available at <a href="../00-Enterprise-Context/Sample-Data/">00-Enterprise-Context/Sample-Data</a>. They cover stores, products, warehouses, inventory, customers, orders, suppliers, sellers and payments.</p>
-<p>Generate or refresh the datasets with:</p>
-<div class="highlight"><pre><span></span><code>make<span class="w"> </span>sample-data
-</code></pre></div>
+<h2 id="34-carrier-and-supply-chain-integration">34. Carrier and Supply Chain Integration</h2>
+<p>RetailNova models Shipway and Shiprocket as illustrative carrier aggregation candidates behind the TMS and Carrier Integration Layer. Direct carrier adapters remain available for contracted or cross-border routes. Provider selection requires coverage, API, webhook, data protection, cost and exit-strategy review.</p>
 
 
 

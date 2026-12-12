@@ -39,3 +39,6 @@ APP-037,Settlement Service,Provides governed settlement service capability.,Doma
 APP-038,Accounts Payable,Provides governed accounts payable capability.,Domain Technical Owner,Active,Migrate,99.95%
 APP-039,Accounts Receivable,Provides governed accounts receivable capability.,Domain Technical Owner,Active,Migrate,99.95%
 APP-040,Store Security Platform,Provides governed store security platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-041,Carrier Integration Layer,Provides vendor-neutral carrier and shipping aggregation integration,Logistics Platform Owner,Active,Invest,99.95%
+APP-042,Shipway Adapter,Provides an illustrative Shipway provider adapter,Logistics Platform Owner,Evaluated,Migrate,99.90%
+APP-043,Shiprocket Adapter,Provides an illustrative Shiprocket provider adapter,Logistics Platform Owner,Evaluated,Migrate,99.90%

@@ -425,6 +425,40 @@
   
 
       
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="carrier-integration/" class="md-tabs__link">
+        
+  
+    
+  
+  Carrier Integration
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../14-Architecture-Catalogues/carrier-provider-catalogue/" class="md-tabs__link">
+        
+  
+    
+  
+  Carrier Providers
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -1503,6 +1537,60 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="carrier-integration/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Carrier Integration
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Target"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../14-Architecture-Catalogues/carrier-provider-catalogue/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Carrier Providers
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Populated"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1528,6 +1616,24 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#carrier-integration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Carrier integration
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#constraints-and-limitations" class="md-nav__link">
@@ -1571,9 +1677,16 @@
 
 
 <h1 id="integration-architecture">Integration Architecture</h1>
-<p>REST APIs support request-response interactions and event streaming provides resilient asynchronous state propagation.</p>
+<h2 id="purpose">Purpose</h2>
+<p>REST APIs support request-response interactions while event streaming provides resilient asynchronous state propagation. External partner integrations use anti-corruption adapters and canonical internal contracts.</p>
+<h2 id="carrier-integration">Carrier integration</h2>
+<p>RetailNova uses the TMS as shipment system of record and a vendor-neutral Carrier Integration Layer for external providers. Illustrative shipping aggregator candidates include Shipway and Shiprocket.</p>
+<ul>
+<li><a href="carrier-integration/">Carrier and Shipping Aggregator Integration</a></li>
+<li><a href="../../14-Architecture-Catalogues/carrier-provider-catalogue/">Carrier provider catalogue</a></li>
+</ul>
 <h2 id="constraints-and-limitations">Constraints and limitations</h2>
-<p>This is an illustrative architecture objective. It does not claim achieved production performance or certification.</p>
+<p>This is an illustrative architecture objective. Exact provider capability, contractual terms, pricing and regional coverage require vendor review.</p>
 <h2 id="related-artefacts">Related artefacts</h2>
 <ul>
 <li><a href="../../09-TOGAF-ADM/">TOGAF ADM</a></li>

@@ -121,6 +121,10 @@
          <lastmod>2026-12-12</lastmod>
     </url>
     <url>
+         <loc>https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/02-Architecture-Landscape/Integration-Architecture/carrier-integration/</loc>
+         <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
          <loc>https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/02-Architecture-Landscape/Security-Architecture/</loc>
          <lastmod>2026-12-12</lastmod>
     </url>
@@ -310,6 +314,10 @@
     </url>
     <url>
          <loc>https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/07-Governance-Repository/Architecture-Decision-Log/ADR-035-infrastructure-as-code/</loc>
+         <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+         <loc>https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/07-Governance-Repository/Architecture-Decision-Log/ADR-036-carrier-aggregator-integration/</loc>
          <lastmod>2026-12-12</lastmod>
     </url>
     <url>
@@ -1538,6 +1546,10 @@
     </url>
     <url>
          <loc>https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/14-Architecture-Catalogues/business-service-catalogue/</loc>
+         <lastmod>2026-12-12</lastmod>
+    </url>
+    <url>
+         <loc>https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/14-Architecture-Catalogues/carrier-provider-catalogue/</loc>
          <lastmod>2026-12-12</lastmod>
     </url>
     <url>

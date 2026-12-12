@@ -39,3 +39,4 @@ ABB-037,Infrastructure as Code,Reusable infrastructure as code capability,"Defin
 ABB-038,Data Lineage,Reusable data lineage capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-038
 ABB-039,Consent Management,Reusable consent management capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-039
 ABB-040,Audit Logging,Reusable audit logging capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-040
+ABB-041,Carrier Integration Capability,Reusable carrier and shipping aggregator integration capability,Normalize provider APIs, translate shipment states and reconcile external providers,Carrier integration interface,Logistics Platform Architect,Active,REQ-067

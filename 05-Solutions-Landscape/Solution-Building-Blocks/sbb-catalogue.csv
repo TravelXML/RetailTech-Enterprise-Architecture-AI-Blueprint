@@ -39,3 +39,6 @@ SBB-037,Model Registry,ABB-037,Production-oriented implementation of model regis
 SBB-038,Human Workflow,ABB-038,Production-oriented implementation of human workflow,"Cloud, regional or store edge as applicable",Platform Engineering,Active
 SBB-039,Audit Service,ABB-039,Production-oriented implementation of audit service,"Cloud, regional or store edge as applicable",Platform Engineering,Active
 SBB-040,Disaster Recovery Runbook,ABB-040,Production-oriented implementation of disaster recovery runbook,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-041,Carrier Integration Service,ABB-041,Vendor-neutral carrier integration service with canonical shipment contracts,Cloud container with provider adapters,Logistics Platform Engineering,Active
+SBB-042,Shipway Adapter,ABB-041,Illustrative Shipway provider adapter,Cloud container,Logistics Platform Engineering,Evaluated
+SBB-043,Shiprocket Adapter,ABB-041,Illustrative Shiprocket provider adapter,Cloud container,Logistics Platform Engineering,Evaluated
