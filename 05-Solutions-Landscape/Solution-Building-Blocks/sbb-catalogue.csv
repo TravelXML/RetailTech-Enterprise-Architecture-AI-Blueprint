@@ -1,0 +1,41 @@
+ID,Name,ABB,Implementation,Deployment,Owner,Lifecycle
+SBB-001,GKE Cluster,ABB-001,Production-oriented implementation of gke cluster,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-002,Cloud Pub/Sub,ABB-002,Production-oriented implementation of cloud pub/sub,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-003,Managed Redis,ABB-003,Production-oriented implementation of managed redis,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-004,OpenSearch,ABB-004,Production-oriented implementation of opensearch,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-005,Model Gateway,ABB-005,Production-oriented implementation of model gateway,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-006,Cloud Identity,ABB-006,Production-oriented implementation of cloud identity,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-007,Inventory Microservice,ABB-007,Production-oriented implementation of inventory microservice,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-008,Payment Service,ABB-008,Production-oriented implementation of payment service,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-009,BigQuery Lakehouse,ABB-009,Production-oriented implementation of bigquery lakehouse,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-010,Vertex AI,ABB-010,Production-oriented implementation of vertex ai,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-011,Customer Data Platform,ABB-011,Production-oriented implementation of customer data platform,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-012,Feature Store,ABB-012,Production-oriented implementation of feature store,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-013,Agent Runtime,ABB-013,Production-oriented implementation of agent runtime,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-014,Policy Engine,ABB-014,Production-oriented implementation of policy engine,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-015,OpenTelemetry Stack,ABB-015,Production-oriented implementation of opentelemetry stack,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-016,Secret Manager,ABB-016,Production-oriented implementation of secret manager,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-017,Cloud KMS,ABB-017,Production-oriented implementation of cloud kms,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-018,Service Mesh,ABB-018,Production-oriented implementation of service mesh,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-019,POS Edge Runtime,ABB-019,Production-oriented implementation of pos edge runtime,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-020,Vaulted Backup,ABB-020,Production-oriented implementation of vaulted backup,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-021,GitLab CI/CD,ABB-021,Production-oriented implementation of gitlab ci/cd,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-022,Terraform Modules,ABB-022,Production-oriented implementation of terraform modules,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-023,Data Catalog,ABB-023,Production-oriented implementation of data catalog,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-024,Quality Engine,ABB-024,Production-oriented implementation of quality engine,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-025,Consent Service,ABB-025,Production-oriented implementation of consent service,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-026,Fraud Service,ABB-026,Production-oriented implementation of fraud service,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-027,Kafka-Compatible Stream,ABB-027,Production-oriented implementation of kafka-compatible stream,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-028,API Management,ABB-028,Production-oriented implementation of api management,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-029,WAF,ABB-029,Production-oriented implementation of waf,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-030,CDN,ABB-030,Production-oriented implementation of cdn,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-031,PostgreSQL,ABB-031,Production-oriented implementation of postgresql,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-032,Cloud SQL,ABB-032,Production-oriented implementation of cloud sql,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-033,Object Storage,ABB-033,Production-oriented implementation of object storage,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-034,Vector Search,ABB-034,Production-oriented implementation of vector search,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-035,RAG Pipeline,ABB-035,Production-oriented implementation of rag pipeline,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-036,Prompt Registry,ABB-036,Production-oriented implementation of prompt registry,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-037,Model Registry,ABB-037,Production-oriented implementation of model registry,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-038,Human Workflow,ABB-038,Production-oriented implementation of human workflow,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-039,Audit Service,ABB-039,Production-oriented implementation of audit service,"Cloud, regional or store edge as applicable",Platform Engineering,Active
+SBB-040,Disaster Recovery Runbook,ABB-040,Production-oriented implementation of disaster recovery runbook,"Cloud, regional or store edge as applicable",Platform Engineering,Active

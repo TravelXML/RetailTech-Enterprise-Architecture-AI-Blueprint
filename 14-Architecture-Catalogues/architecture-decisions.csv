@@ -1,0 +1,36 @@
+ID,Title,Status,Owner,ReviewDate
+ADR-001,Microservices versus Modular Monolith,Approved,Architecture Review Board,2026-12-12
+ADR-002,Synchronous versus Asynchronous Communication,Approved,Architecture Review Board,2026-12-12
+ADR-003,Event Streaming Platform,Approved,Architecture Review Board,2026-12-12
+ADR-004,Product Search Engine,Approved,Architecture Review Board,2026-12-12
+ADR-005,Cloud Platform,Approved,Architecture Review Board,2026-12-12
+ADR-006,Kubernetes Adoption,Approved,Architecture Review Board,2026-12-12
+ADR-007,Database per Service,Approved,Architecture Review Board,2026-12-12
+ADR-008,Distributed Inventory Consistency,Approved,Architecture Review Board,2026-12-12
+ADR-009,Inventory Reservation Strategy,Approved,Architecture Review Board,2026-12-12
+ADR-010,Order Orchestration versus Choreography,Approved,Architecture Review Board,2026-12-12
+ADR-011,Payment Idempotency,Approved,Architecture Review Board,2026-12-12
+ADR-012,Refund Consistency,Approved,Architecture Review Board,2026-12-12
+ADR-013,Offline POS Synchronisation,Approved,Architecture Review Board,2026-12-12
+ADR-014,Multi-region Deployment,Approved,Architecture Review Board,2026-12-12
+ADR-015,Disaster Recovery,Approved,Architecture Review Board,2026-12-12
+ADR-016,Customer Identity Platform,Approved,Architecture Review Board,2026-12-12
+ADR-017,API Gateway,Approved,Architecture Review Board,2026-12-12
+ADR-018,Data Warehouse versus Lakehouse,Approved,Architecture Review Board,2026-12-12
+ADR-019,Master Data Management,Approved,Architecture Review Board,2026-12-12
+ADR-020,Data Mesh Adoption,Approved,Architecture Review Board,2026-12-12
+ADR-021,Application Modernisation,Approved,Architecture Review Board,2026-12-12
+ADR-022,AI Model Gateway,Approved,Architecture Review Board,2026-12-12
+ADR-023,Vector Database Selection,Approved,Architecture Review Board,2026-12-12
+ADR-024,RAG Retrieval Strategy,Approved,Architecture Review Board,2026-12-12
+ADR-025,AI Agent Orchestration,Approved,Architecture Review Board,2026-12-12
+ADR-026,AI Permission Boundaries,Approved,Architecture Review Board,2026-12-12
+ADR-027,Human Approval for Financial Actions,Approved,Architecture Review Board,2026-12-12
+ADR-028,AI Evaluation,Approved,Architecture Review Board,2026-12-12
+ADR-029,AI Model Fallback,Approved,Architecture Review Board,2026-12-12
+ADR-030,AI Observability,Approved,Architecture Review Board,2026-12-12
+ADR-031,AI Cost Controls,Approved,Architecture Review Board,2026-12-12
+ADR-032,Secrets Management,Approved,Architecture Review Board,2026-12-12
+ADR-033,Service Mesh Adoption,Approved,Architecture Review Board,2026-12-12
+ADR-034,Technology Standardisation,Approved,Architecture Review Board,2026-12-12
+ADR-035,Infrastructure as Code,Approved,Architecture Review Board,2026-12-12

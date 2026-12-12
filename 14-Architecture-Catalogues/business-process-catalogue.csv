@@ -1,0 +1,41 @@
+ID,Name,Owner,Trigger,Automation,Risk
+PROC-001,Customer onboarding,Supply Chain Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-002,Browse-to-buy,Finance Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-003,Order-to-cash,Operations Process Owner,Scheduled or user-initiated event,Hybrid,High
+PROC-004,Procure-to-pay,Customer Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-005,Forecast-to-replenish,Commerce Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-006,Inventory reservation,Supply Chain Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-007,Warehouse fulfilment,Finance Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-008,Click and collect,Operations Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-009,Ship from store,Customer Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-010,Return-to-refund,Commerce Process Owner,Scheduled or user-initiated event,Hybrid,High
+PROC-011,Supplier onboarding,Supply Chain Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-012,Marketplace seller onboarding,Finance Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-013,Seller settlement,Operations Process Owner,Scheduled or user-initiated event,Hybrid,High
+PROC-014,Payment reconciliation,Customer Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-015,Store checkout,Commerce Process Owner,Scheduled or user-initiated event,Hybrid,High
+PROC-016,Pricing and promotion management,Supply Chain Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-017,Customer support,Finance Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-018,Product catalogue onboarding,Operations Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-019,Inventory transfer,Customer Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-020,Financial month-end closing,Commerce Process Owner,Scheduled or user-initiated event,High,High
+PROC-021,Cart recovery,Supply Chain Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-022,Subscription management,Finance Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-023,Gift card issuance,Operations Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-024,Loyalty redemption,Customer Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-025,Dynamic pricing approval,Commerce Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-026,Fraud review,Supply Chain Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-027,Carrier allocation,Finance Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-028,Proof of delivery,Operations Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-029,Reverse logistics,Customer Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-030,Marketplace dispute,Commerce Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-031,Store opening,Supply Chain Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-032,Store closing,Finance Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-033,Cycle count,Operations Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-034,Shrinkage investigation,Customer Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-035,Markdown execution,Commerce Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-036,Promotion eligibility,Supply Chain Process Owner,Scheduled or user-initiated event,High,Medium
+PROC-037,B2B quotation,Finance Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-038,B2B checkout,Operations Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-039,Demand sensing,Customer Process Owner,Scheduled or user-initiated event,Hybrid,Medium
+PROC-040,S&OP meeting,Commerce Process Owner,Scheduled or user-initiated event,High,Medium

@@ -1,0 +1,10 @@
+{
+  "eventType":"OrderCreated",
+  "eventVersion":"1.0",
+  "eventId":"evt-fict-0001",
+  "correlationId":"corr-fict-0001",
+  "occurredAt":"2026-12-12T10:00:00Z",
+  "orderId":"ord-fict-0001",
+  "customerId":"cust-fict-0001",
+  "lines":[{"sku":"SKU-0001","quantity":2}]
+}
