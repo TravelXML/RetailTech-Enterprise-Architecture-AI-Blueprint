@@ -199,7 +199,9 @@ Architecture decisions document alternatives, cost, limitations, migration risk 
 
 Supports REST, GraphQL where justified, webhooks, event streaming, queues, batch, CDC and ERP or partner integrations. Patterns include saga, transactional outbox, idempotent consumer, CQRS, event sourcing, circuit breaker, exponential retry, DLQ, bulkhead, API composition, anti-corruption, strangler fig, backpressure, cache-aside and schema evolution.
 
-Events include ProductCreated, PriceChanged, InventoryUpdated, InventoryReserved, InventoryReservationExpired, OrderCreated, OrderConfirmed, PaymentAuthorized, PaymentCaptured, ShipmentCreated, OrderDelivered, ReturnRequested, RefundCompleted and SellerSettlementCompleted.
+Carrier integrations use a vendor-neutral TMS and Carrier Integration Layer. Shipway and Shiprocket may be evaluated as shipping aggregation adapters for supported regions, but neither should own RetailNova order or shipment master data. Direct carriers and aggregator adapters share normalized label, tracking, pickup, exception and proof-of-delivery contracts.
+
+See [Carrier and Shipping Aggregator Integration](02-Architecture-Landscape/Integration-Architecture/carrier-integration.md) and [Carrier Provider Catalogue](14-Architecture-Catalogues/carrier-provider-catalogue.md).
 
 ## 11. Security Architecture
 
@@ -389,13 +391,7 @@ Key implementation reports:
 - [Known Limitations](KNOWN-LIMITATIONS.md)
 - [Implementation Status](IMPLEMENTATION-STATUS.md)
 
-## 34. Sample Data
+## 34. Carrier and Supply Chain Integration
 
-Synthetic CSV and JSON datasets are available at [00-Enterprise-Context/Sample-Data](00-Enterprise-Context/Sample-Data/README.md). They cover stores, products, warehouses, inventory, customers, orders, suppliers, sellers and payments.
-
-Generate or refresh the datasets with:
-
-```bash
-make sample-data
-```
+RetailNova models Shipway and Shiprocket as illustrative carrier aggregation candidates behind the TMS and Carrier Integration Layer. Direct carrier adapters remain available for contracted or cross-border routes. Provider selection requires coverage, API, webhook, data protection, cost and exit-strategy review.
 

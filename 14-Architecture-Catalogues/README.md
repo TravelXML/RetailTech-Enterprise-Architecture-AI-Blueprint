@@ -47,6 +47,10 @@ The catalogue library provides searchable, controlled and machine-readable archi
 - [Application Portfolio Catalogue](./application-portfolio-catalogue.md)
 - [Architecture Decisions Catalogue](./architecture-decisions-catalogue.md)
 
+## Carrier Providers
+
+- [Carrier Provider Catalogue](carrier-provider-catalogue.md)
+
 ## Governance
 Every record must use a stable ID, named owner and lifecycle state. Financial benefits and target outcomes remain illustrative until verified.
 

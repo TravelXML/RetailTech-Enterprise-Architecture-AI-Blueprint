@@ -1,0 +1,5 @@
+ProviderID,Name,Role,CountryScope,IntegrationPattern,SystemOfRecord,Status,Owner,ReviewCriteria
+CAR-001,Shipway,Shipping aggregation candidate,India and supported regions,REST adapter and webhook or polling,TMS shipment record,Evaluated,Logistics Platform Owner,API coverage,pricing,data residency,webhook reliability,exit strategy
+CAR-002,Shiprocket,Shipping aggregation candidate,India and supported regions,REST adapter and webhook or polling,TMS shipment record,Evaluated,Logistics Platform Owner,Carrier coverage,fulfilment cost,tracking consistency,data protection,exit strategy
+CAR-003,Direct Carrier A,Illustrative direct carrier,Regional routes,REST adapter and provider-specific tracking,TMS shipment record,SelectedCandidate,Logistics Platform Owner,Contract capacity,regional coverage,performance,failover
+CAR-004,Direct Carrier B,Illustrative direct carrier,Long-distance and cross-border routes,REST adapter and provider-specific tracking,TMS shipment record,SelectedCandidate,Logistics Platform Owner,International coverage,customs support,tracking,financial reconciliation

@@ -96,6 +96,8 @@ nav:
   - Transformation Roadmap: 17-Architecture-Roadmaps/README.md
   - Case Studies: 13-Case-Studies/README.md
   - Master Implementation Record: MASTER-IMPLEMENTATION-PROMPT.md
+  - Carrier Integration: 02-Architecture-Landscape/Integration-Architecture/carrier-integration.md
+  - Carrier Providers: 14-Architecture-Catalogues/carrier-provider-catalogue.md
 
 docs_dir: docs
 site_dir: site

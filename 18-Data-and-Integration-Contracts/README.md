@@ -18,3 +18,9 @@ Follow repository metadata, identifier, and relative-link conventions. Run valid
 - [Enterprise context](../00-Enterprise-Context/README.md)
 - [Catalogues](../14-Architecture-Catalogues/README.md)
 - [TOGAF ADM](../09-TOGAF-ADM/README.md)
+
+## Carrier integration examples
+
+- [Carrier integration OpenAPI](carrier-integration-openapi.yaml)
+- [Carrier status event](carrier-status-updated-event.json)
+- [Carrier integration architecture](../02-Architecture-Landscape/Integration-Architecture/carrier-integration.md)
