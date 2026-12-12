@@ -8,133 +8,35 @@ A comprehensive Enterprise Architecture repository for **RetailNova**, a fiction
 
 > All figures and enterprise scenarios are fictional illustrative sample data.
 
-<div class="grid cards" markdown>
-
--   :fontawesome-solid-store: **1,200**
-
-    Retail stores
-
--   :fontawesome-solid-boxes-stacked: **2M**
-
-    Active SKUs
-
--   :fontawesome-solid-users: **25M**
-
-    Active customers
-
--   :fontawesome-solid-robot: **35**
-
-    AI use cases
-
-</div>
+| 1,200 | 2M | 25M | 35 |
+|---:|---:|---:|---:|
+| Retail stores | Active SKUs | Active customers | AI use cases |
 
 ## Architecture Repository
 
-<div class="grid cards" markdown>
-
--   :fontawesome-solid-sitemap: **Architecture Metamodel**
-
-    Identifier conventions, relationships, taxonomy and the enterprise metamodel.
-
-    [Explore architecture metamodel](01-Architecture-Metamodel/README.md)
-
--   :fontawesome-solid-map: **Architecture Landscape**
-
-    Baseline, transition and target views across all architecture domains.
-
-    [Explore architecture landscape](02-Architecture-Landscape/README.md)
-
--   :fontawesome-solid-book: **Reference Library**
-
-    Principles, patterns, industry models and reusable reference architectures.
-
-    [Explore reference library](03-Reference-Library/README.md)
-
--   :fontawesome-solid-list-check: **Standards Library**
-
-    Technology, security, data, cloud, integration and AI standards.
-
-    [Explore standards](04-Standards-Library/README.md)
-
--   :fontawesome-solid-cubes: **Solutions Landscape**
-
-    Architecture Building Blocks, Solution Building Blocks and reusable components.
-
-    [Explore solutions](05-Solutions-Landscape/README.md)
-
--   :fontawesome-solid-file-circle-check: **Requirements Repository**
-
-    Strategic, functional, non-functional, security and AI requirements.
-
-    [Explore requirements](06-Architecture-Requirements-Repository/README.md)
-
--   :fontawesome-solid-shield-halved: **Governance Repository**
-
-    ADRs, reviews, risks, exceptions, contracts and change control.
-
-    [Explore governance](07-Governance-Repository/README.md)
-
--   :fontawesome-solid-building-columns: **Architecture Capability**
-
-    Charter, organization, skills, maturity and operating model.
-
-    [Explore capability](08-Architecture-Capability/README.md)
-
-</div>
+| Repository component | Description |
+|---|---|
+| [Architecture Metamodel](01-Architecture-Metamodel/README.md) | Identifier conventions, relationships, taxonomy and the enterprise metamodel. |
+| [Architecture Landscape](02-Architecture-Landscape/README.md) | Baseline, transition and target views across all architecture domains. |
+| [Reference Library](03-Reference-Library/README.md) | Principles, patterns, industry models and reusable reference architectures. |
+| [Standards Library](04-Standards-Library/README.md) | Technology, security, data, cloud, integration and AI standards. |
+| [Solutions Landscape](05-Solutions-Landscape/README.md) | Architecture Building Blocks, Solution Building Blocks and reusable components. |
+| [Requirements Repository](06-Architecture-Requirements-Repository/README.md) | Strategic, functional, non-functional, security and AI requirements. |
+| [Governance Repository](07-Governance-Repository/README.md) | ADRs, reviews, risks, exceptions, contracts and change control. |
+| [Architecture Capability](08-Architecture-Capability/README.md) | Charter, organization, skills, maturity and operating model. |
 
 ## Explore the Enterprise
 
-<div class="grid cards" markdown>
-
--   :fontawesome-solid-route: **TOGAF ADM**
-
-    Complete coverage of the architecture development lifecycle.
-
-    [Open TOGAF ADM](09-TOGAF-ADM/README.md)
-
--   :fontawesome-solid-brain: **AI Transformation**
-
-    Strategy, use cases, agentic AI, governance and the enterprise AI platform.
-
-    [Open AI transformation](10-AI-Transformation/README.md)
-
--   :fontawesome-solid-chart-gantt: **Transformation Roadmap**
-
-    Foundation, commerce modernization, omnichannel delivery and enterprise AI.
-
-    [Open roadmap](17-Architecture-Roadmaps/README.md)
-
--   :fontawesome-solid-diagram-project: **Architecture Gallery**
-
-    70 editable Mermaid viewpoints across business, data, application, technology, security and AI.
-
-    [Browse diagrams](11-Architecture-Diagrams/README.md)
-
--   :fontawesome-solid-table-list: **Catalogues**
-
-    Applications, data, technologies, capabilities, requirements and AI inventory.
-
-    [Browse catalogues](14-Architecture-Catalogues/README.md)
-
--   :fontawesome-solid-file-lines: **Templates**
-
-    40 blank and 40 populated RetailNova architecture templates.
-
-    [Browse templates](12-Architecture-Templates/Template-Index/README.md)
-
--   :fontawesome-solid-building: **Case Studies**
-
-    20 RetailNova architecture scenarios covering commerce, supply chain, security and AI.
-
-    [Browse case studies](13-Case-Studies/README.md)
-
--   :fontawesome-solid-magnifying-glass: **Traceability**
-
-    Trace objectives through capabilities, requirements, building blocks and work packages.
-
-    [View matrices](15-Architecture-Matrices/README.md)
-
-</div>
+| Navigation area | Description |
+|---|---|
+| [TOGAF ADM](09-TOGAF-ADM/README.md) | Complete coverage of the architecture development lifecycle. |
+| [AI Transformation](10-AI-Transformation/README.md) | Strategy, use cases, agentic AI, governance and the enterprise AI platform. |
+| [Transformation Roadmap](17-Architecture-Roadmaps/README.md) | Foundation, commerce modernization, omnichannel delivery and enterprise AI. |
+| [Architecture Gallery](11-Architecture-Diagrams/README.md) | 70 editable Mermaid viewpoints across business, data, application, technology, security and AI. |
+| [Catalogues](14-Architecture-Catalogues/README.md) | Applications, data, technologies, capabilities, requirements and AI inventory. |
+| [Templates](12-Architecture-Templates/Template-Index/README.md) | 40 blank and 40 populated RetailNova architecture templates. |
+| [Case Studies](13-Case-Studies/README.md) | 20 RetailNova architecture scenarios covering commerce, supply chain, security and AI. |
+| [Traceability Matrices](15-Architecture-Matrices/README.md) | Trace objectives through capabilities, requirements, building blocks and work packages. |
 
 ## Architecture Domains
 

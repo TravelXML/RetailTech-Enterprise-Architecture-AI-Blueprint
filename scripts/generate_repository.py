@@ -19,7 +19,7 @@ def csv_write(rel,headers,rows):
         w=csv.DictWriter(f,fieldnames=headers); w.writeheader(); w.writerows(rows)
 
 # Root governance docs
-write('README.md', md('RetailTech Enterprise Architecture & AI Blueprint','## RetailNova Enterprise Blueprint\n\n**TOGAF 10 - Omnichannel Retail - Enterprise AI Transformation**\n\nA comprehensive Enterprise Architecture repository for **RetailNova**, a fictional 1,200-store multinational omnichannel retailer, created under the **UltimateSystemDesign** brand.\n\n> All figures and enterprise scenarios are fictional illustrative sample data.\n\n<div class="grid cards" markdown>\n\n- **1,200** - Retail stores\n- **2M** - Active SKUs\n- **25M** - Active customers\n- **35** - AI use cases\n\n</div>\n\n## Architecture Repository\n\n- [Architecture Metamodel](01-Architecture-Metamodel/README.md)\n- [Architecture Landscape](02-Architecture-Landscape/README.md)\n- [Reference Library](03-Reference-Library/README.md)\n- [Standards Library](04-Standards-Library/README.md)\n- [Solutions Landscape](05-Solutions-Landscape/README.md)\n- [Requirements Repository](06-Architecture-Requirements-Repository/README.md)\n- [Governance Repository](07-Governance-Repository/README.md)\n- [Architecture Capability](08-Architecture-Capability/README.md)\n\n## Explore the Enterprise\n\n- [TOGAF ADM](09-TOGAF-ADM/README.md)\n- [AI Transformation](10-AI-Transformation/README.md)\n- [Architecture Gallery](11-Architecture-Diagrams/README.md)\n- [Templates](12-Architecture-Templates/Template-Index/README.md)\n- [Case Studies](13-Case-Studies/README.md)\n- [Catalogues](14-Architecture-Catalogues/README.md)\n- [Matrices](15-Architecture-Matrices/README.md)\n- [Transformation Roadmap](17-Architecture-Roadmaps/README.md)\n\n## Getting Started\n\n```bash\npython3 -m pip install -r requirements.txt\nmake serve\nmake validate\nmake build\n```'))
+write('README.md', md('RetailTech Enterprise Architecture & AI Blueprint','## RetailNova Enterprise Blueprint\n\n**TOGAF 10 - Omnichannel Retail - Enterprise AI Transformation**\n\nA comprehensive Enterprise Architecture repository for **RetailNova**, a fictional 1,200-store multinational omnichannel retailer, created under the **UltimateSystemDesign** brand.\n\n> All figures and enterprise scenarios are fictional illustrative sample data.\n\n| 1,200 | 2M | 25M | 35 |\n|---:|---:|---:|---:|\n| Retail stores | Active SKUs | Active customers | AI use cases |\n\n## Architecture Repository\n\n| Repository component | Description |\n|---|---|\n| [Architecture Metamodel](01-Architecture-Metamodel/README.md) | Identifier conventions, relationships, taxonomy and metamodel. |\n| [Architecture Landscape](02-Architecture-Landscape/README.md) | Baseline, transition and target architecture views. |\n| [Reference Library](03-Reference-Library/README.md) | Principles, patterns and reusable reference architectures. |\n| [Standards Library](04-Standards-Library/README.md) | Technology, security, data, cloud, integration and AI standards. |\n| [Solutions Landscape](05-Solutions-Landscape/README.md) | Architecture and Solution Building Blocks. |\n| [Requirements Repository](06-Architecture-Requirements-Repository/README.md) | Strategic, functional, non-functional and AI requirements. |\n| [Governance Repository](07-Governance-Repository/README.md) | ADRs, reviews, risks, exceptions and contracts. |\n| [Architecture Capability](08-Architecture-Capability/README.md) | Charter, organization, skills, maturity and operating model. |\n\n## Explore the Enterprise\n\n- [TOGAF ADM](09-TOGAF-ADM/README.md)\n- [AI Transformation](10-AI-Transformation/README.md)\n- [Architecture Gallery](11-Architecture-Diagrams/README.md)\n- [Templates](12-Architecture-Templates/Template-Index/README.md)\n- [Case Studies](13-Case-Studies/README.md)\n- [Catalogues](14-Architecture-Catalogues/README.md)\n- [Matrices](15-Architecture-Matrices/README.md)\n- [Transformation Roadmap](17-Architecture-Roadmaps/README.md)\n\n## Getting Started\n\n```bash\npython3 -m pip install -r requirements.txt\nmake serve\nmake validate\nmake build\n```'))
 write('LICENSE','MIT License\n\nCopyright (c) 2026 UltimateSystemDesign\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files, to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, subject to the terms stated below.\n')
 write('CONTRIBUTING.md','# Contributing\n\nUse repository IDs, metadata, and relative links. Run `make validate` before submitting. Architecture decisions require an ADR and governance review.')
 write('CODE_OF_CONDUCT.md','# Code of Conduct\n\nTreat contributors respectfully and professionally. Report conduct concerns to the repository maintainers.')
@@ -301,7 +301,17 @@ write('.github/workflows/docs-and-validation.yml','''name: Documentation and Arc
 
 on:
   push:
+    branches: [main]
   pull_request:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -314,6 +324,28 @@ jobs:
       - run: python3 -m pip install -r requirements.txt
       - run: make validate
       - run: make build
+
+  deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install -r requirements.txt
+      - run: make build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
 ''')
 write('.github/pull_request_template.md','# Pull Request\n\n## Summary\nDescribe architecture changes.\n\n## Traceability\nList IDs and affected diagrams/catalogues.\n\n## Validation\n- [ ] `make validate`\n- [ ] `make build`')
 write('.gitignore','__pycache__/\n*.pyc\.venv/\nsite/\n.DS_Store\n')
