@@ -49,3 +49,7 @@ make serve
 make validate
 make build
 ```
+
+## Master Implementation Specification
+
+[Read the complete Master Implementation Prompt and implementation scope](MASTER-IMPLEMENTATION-PROMPT.md).

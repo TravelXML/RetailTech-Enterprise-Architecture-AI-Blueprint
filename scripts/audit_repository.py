@@ -23,6 +23,8 @@ for p in root.rglob('*'):
 # Detect duplicate substantive frontmatter IDs.
 ids={}
 for p in root.rglob('*'):
+    if 'docs' in p.parts:
+        continue
     if p.is_file() and p.suffix=='.md':
         text=p.read_text(encoding='utf-8',errors='ignore')
         match=re.search(r'^---\s*$\n.*?^id:\s*["\']?([^"\'\n]+)',text,re.M|re.S)

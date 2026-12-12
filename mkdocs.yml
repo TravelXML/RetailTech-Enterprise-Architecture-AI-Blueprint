@@ -94,6 +94,7 @@ nav:
   - Templates: 12-Architecture-Templates/Template-Index/README.md
   - Transformation Roadmap: 17-Architecture-Roadmaps/README.md
   - Case Studies: 13-Case-Studies/README.md
+  - Master Implementation Record: MASTER-IMPLEMENTATION-PROMPT.md
 
 docs_dir: docs
 site_dir: site
