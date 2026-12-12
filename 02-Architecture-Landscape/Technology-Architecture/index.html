@@ -408,6 +408,23 @@
   
 
       
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-tabs__link">
+        
+  
+    
+  
+  Master Implementation Record
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -1438,6 +1455,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Master Implementation Record
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Populated"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1463,6 +1507,78 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cloud-platform" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cloud platform
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#compute-and-containers" class="md-nav__link">
+    <span class="md-ellipsis">
+      Compute and containers
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-and-messaging" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data and messaging
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#networking-and-security" class="md-nav__link">
+    <span class="md-ellipsis">
+      Networking and security
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#store-and-edge" class="md-nav__link">
+    <span class="md-ellipsis">
+      Store and edge
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Operations
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#non-functional-targets" class="md-nav__link">
+    <span class="md-ellipsis">
+      Non-functional targets
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#constraints-and-limitations" class="md-nav__link">
@@ -1506,7 +1622,52 @@
 
 
 <h1 id="technology-architecture">Technology Architecture</h1>
-<p>Google Cloud is illustrative; GKE, PostgreSQL, managed cache, OpenSearch, Pub/Sub or Kafka-compatible streaming, BigQuery and observability form the platform.</p>
+<h2 id="purpose">Purpose</h2>
+<p>Provide a scalable, resilient and governed technology foundation for multinational omnichannel retail operations.</p>
+<h2 id="cloud-platform">Cloud platform</h2>
+<p>Google Cloud is the illustrative primary cloud platform. The architecture avoids unnecessary multi-cloud complexity while retaining vendor-neutral building blocks and portable deployment patterns.</p>
+<h2 id="compute-and-containers">Compute and containers</h2>
+<ul>
+<li>Google Kubernetes Engine for long-running domain services</li>
+<li>Serverless platforms for event and low-volume workloads</li>
+<li>Container platforms for consistent CI/CD and workload isolation</li>
+<li>Service mesh where east-west observability and policy justify operating cost</li>
+</ul>
+<h2 id="data-and-messaging">Data and messaging</h2>
+<ul>
+<li>PostgreSQL or Cloud SQL for transactional domain data</li>
+<li>Redis or managed cache for cache-aside access</li>
+<li>OpenSearch for product and operational search</li>
+<li>Pub/Sub or Kafka-compatible streaming for event flow</li>
+<li>Object storage for assets and data lake</li>
+<li>BigQuery or lakehouse for analytics and reporting</li>
+</ul>
+<h2 id="networking-and-security">Networking and security</h2>
+<ul>
+<li>API management and WAF at external boundaries</li>
+<li>Workload identity and secrets management</li>
+<li>Cloud KMS for encryption key control</li>
+<li>Private connectivity and network segmentation</li>
+<li>Zero Trust policy enforcement for users, services and workloads</li>
+</ul>
+<h2 id="store-and-edge">Store and edge</h2>
+<p>Store edge runtimes support POS availability during network loss, local transaction signing, bounded offline inventory control and later synchronization with conflict resolution.</p>
+<h2 id="operations">Operations</h2>
+<ul>
+<li>CI/CD with infrastructure as code</li>
+<li>OpenTelemetry for traces, metrics and logs</li>
+<li>Prometheus and Grafana for operational visibility</li>
+<li>FinOps cost attribution by product, store and environment</li>
+<li>Backup and disaster recovery for regional continuity</li>
+<li>RFID, barcode and IoT gateways</li>
+</ul>
+<h2 id="non-functional-targets">Non-functional targets</h2>
+<ul>
+<li>Critical commerce RTO: 15 minutes</li>
+<li>Critical commerce RPO: 1 minute</li>
+<li>Store checkout availability: 99.99%</li>
+<li>eCommerce availability: 99.95%</li>
+</ul>
 <h2 id="constraints-and-limitations">Constraints and limitations</h2>
 <p>This is an illustrative architecture objective. It does not claim achieved production performance or certification.</p>
 <h2 id="related-artefacts">Related artefacts</h2>

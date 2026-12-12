@@ -408,6 +408,23 @@
   
 
       
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-tabs__link">
+        
+  
+    
+  
+  Master Implementation Record
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -1438,6 +1455,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Master Implementation Record
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Populated"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1463,6 +1507,69 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-domains" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data domains
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#canonical-entities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Canonical entities
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-ownership" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data ownership
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#architecture-capabilities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Architecture capabilities
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#baseline-and-target" class="md-nav__link">
+    <span class="md-ellipsis">
+      Baseline and target
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security-and-privacy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Security and privacy
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#constraints-and-limitations" class="md-nav__link">
@@ -1506,7 +1613,53 @@
 
 
 <h1 id="data-architecture">Data Architecture</h1>
-<p>Canonical entities, data products, master data management, lakehouse analytics and governed event contracts provide consistent information.</p>
+<h2 id="purpose">Purpose</h2>
+<p>Design a governed enterprise data architecture for customer, product, inventory, order, payment, supplier and marketplace domains across 12 countries.</p>
+<h2 id="data-domains">Data domains</h2>
+<ul>
+<li>Customer and identity</li>
+<li>Product and catalogue</li>
+<li>Supplier and seller</li>
+<li>Inventory and reservations</li>
+<li>Pricing and promotion</li>
+<li>Cart and order</li>
+<li>Payment and refund</li>
+<li>Store and location</li>
+<li>Fulfilment and logistics</li>
+<li>Financial and settlement</li>
+<li>Consent and privacy</li>
+<li>AI features and models</li>
+</ul>
+<h2 id="canonical-entities">Canonical entities</h2>
+<p>Product, SKU, Category, Brand, Supplier, Seller, Customer, Store, Warehouse, Inventory, Inventory Reservation, Price, Promotion, Cart, Order, Order Line, Purchase Order, Shipment, Payment, Refund, Return, Invoice, Settlement and Loyalty Account.</p>
+<h2 id="data-ownership">Data ownership</h2>
+<ul>
+<li>PIM owns authoritative product and SKU master data.</li>
+<li>IMS owns available inventory and reservation state.</li>
+<li>OMS owns order state and order line state.</li>
+<li>Payment platform owns authorization and capture records.</li>
+<li>ERP owns accounting and settlement records.</li>
+<li>CDP owns consented marketing profiles and segments.</li>
+</ul>
+<p>Consuming applications receive master data through APIs or events and do not directly modify a system of record.</p>
+<h2 id="architecture-capabilities">Architecture capabilities</h2>
+<ul>
+<li>Conceptual, logical and physical models</li>
+<li>Canonical JSON and event contracts</li>
+<li>Data dictionaries and classification</li>
+<li>Master data management and stewardship</li>
+<li>Data quality rules and monitoring</li>
+<li>Data lineage and metadata</li>
+<li>Customer 360 and Product 360</li>
+<li>Inventory 360 and real-time propagation</li>
+<li>Lakehouse and analytics platforms</li>
+<li>Consent management and retention</li>
+<li>Data mesh operating model assessment</li>
+</ul>
+<h2 id="baseline-and-target">Baseline and target</h2>
+<p>The baseline uses fragmented sources and batch synchronization. The target uses domain ownership, published contracts, CDC and event streaming for operations, with lakehouse ingestion for analytics.</p>
+<h2 id="security-and-privacy">Security and privacy</h2>
+<p>Data is classified as public, internal, confidential or restricted. Payment and customer data require tokenization, encryption, least privilege, purpose-based consent and regional retention controls.</p>
 <h2 id="constraints-and-limitations">Constraints and limitations</h2>
 <p>This is an illustrative architecture objective. It does not claim achieved production performance or certification.</p>
 <h2 id="related-artefacts">Related artefacts</h2>

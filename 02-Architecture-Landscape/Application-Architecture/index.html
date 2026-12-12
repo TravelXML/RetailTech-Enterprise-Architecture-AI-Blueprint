@@ -408,6 +408,23 @@
   
 
       
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-tabs__link">
+        
+  
+    
+  
+  Master Implementation Record
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -1438,6 +1455,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Master Implementation Record
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Populated"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1463,6 +1507,60 @@
       Table of contents
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#purpose" class="md-nav__link">
+    <span class="md-ellipsis">
+      Purpose
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#target-portfolio" class="md-nav__link">
+    <span class="md-ellipsis">
+      Target portfolio
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#architectural-boundaries" class="md-nav__link">
+    <span class="md-ellipsis">
+      Architectural boundaries
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rationalization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Rationalization
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#application-characteristics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Application characteristics
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interaction-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Interaction principles
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#constraints-and-limitations" class="md-nav__link">
@@ -1506,7 +1604,44 @@
 
 
 <h1 id="application-architecture">Application Architecture</h1>
-<p>The target application portfolio separates storefront, catalogue, pricing, inventory, order, payment, fulfilment and enterprise platforms.</p>
+<h2 id="purpose">Purpose</h2>
+<p>Define the target application portfolio and boundaries for RetailNova commerce, fulfilment, supply chain, financial and corporate functions.</p>
+<h2 id="target-portfolio">Target portfolio</h2>
+<ul>
+<li>eCommerce storefront and mobile app</li>
+<li>Store POS and mobile POS</li>
+<li>API gateway and identity provider</li>
+<li>PIM, DAM and catalogue service</li>
+<li>Search, pricing, promotion, cart and checkout</li>
+<li>OMS and inventory reservation service</li>
+<li>WMS and TMS</li>
+<li>Supplier management and marketplace platform</li>
+<li>Payment orchestration and fraud platform</li>
+<li>Returns management</li>
+<li>ERP, CRM and customer data platform</li>
+<li>Loyalty and notification services</li>
+<li>Data and AI platforms</li>
+<li>Enterprise integration platform</li>
+</ul>
+<h2 id="architectural-boundaries">Architectural boundaries</h2>
+<p>Each domain owns its authoritative state. Cross-domain changes use versioned APIs or events. UI applications compose data but do not become shared master data systems.</p>
+<h2 id="rationalization">Rationalization</h2>
+<ul>
+<li>Invest: catalogue, search, inventory, OMS, payment, data and AI platforms</li>
+<li>Migrate: storefront, pricing, PIM, supplier, WMS and ERP integrations</li>
+<li>Tolerate: stable legacy capabilities during coexistence</li>
+<li>Eliminate: duplicate integration hubs, redundant inventory stores and legacy interfaces after evidence-based cutover</li>
+</ul>
+<h2 id="application-characteristics">Application characteristics</h2>
+<p>Every application records ID, purpose, capabilities, business and technical owners, lifecycle, technology stack, data ownership, security, availability, recovery objectives, deployment model, risk, cost and modernization disposition.</p>
+<h2 id="interaction-principles">Interaction principles</h2>
+<ul>
+<li>Use APIs for request-response operations.</li>
+<li>Use events for durable state propagation.</li>
+<li>Use transactional outbox for atomic database and event publication.</li>
+<li>Use idempotency keys for checkout and payment operations.</li>
+<li>Use anti-corruption layers at legacy boundaries.</li>
+</ul>
 <h2 id="constraints-and-limitations">Constraints and limitations</h2>
 <p>This is an illustrative architecture objective. It does not claim achieved production performance or certification.</p>
 <h2 id="related-artefacts">Related artefacts</h2>

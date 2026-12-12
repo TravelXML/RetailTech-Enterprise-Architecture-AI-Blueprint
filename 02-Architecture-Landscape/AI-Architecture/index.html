@@ -408,6 +408,23 @@
   
 
       
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-tabs__link">
+        
+  
+    
+  
+  Master Implementation Record
+
+      </a>
+    </li>
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -1438,6 +1455,33 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../MASTER-IMPLEMENTATION-PROMPT/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Master Implementation Record
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--Populated"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -1465,18 +1509,54 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#constraints-and-limitations" class="md-nav__link">
+  <a href="#purpose" class="md-nav__link">
     <span class="md-ellipsis">
-      Constraints and limitations
+      Purpose
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#related-artefacts" class="md-nav__link">
+  <a href="#platform-components" class="md-nav__link">
     <span class="md-ellipsis">
-      Related artefacts
+      Platform components
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#execution-boundary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Execution boundary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#agent-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      Agent architecture
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#responsible-ai-controls" class="md-nav__link">
+    <span class="md-ellipsis">
+      Responsible AI controls
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#data-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      Data flow
     </span>
   </a>
   
@@ -1506,15 +1586,45 @@
 
 
 <h1 id="ai-architecture">AI Architecture</h1>
-<p>Model gateway, registries, RAG, feature store, model serving, agent orchestration, policy enforcement, evaluation and observability provide controlled AI capability.</p>
-<h2 id="constraints-and-limitations">Constraints and limitations</h2>
-<p>This is an illustrative architecture objective. It does not claim achieved production performance or certification.</p>
-<h2 id="related-artefacts">Related artefacts</h2>
+<h2 id="purpose">Purpose</h2>
+<p>Provide reusable, governed enterprise AI capabilities while preventing uncontrolled automated actions across financial, inventory, pricing and procurement operations.</p>
+<h2 id="platform-components">Platform components</h2>
 <ul>
-<li><a href="../../09-TOGAF-ADM/">TOGAF ADM</a></li>
-<li><a href="../../14-Architecture-Catalogues/architecture-decisions.csv">Architecture decisions</a></li>
-<li><a href="../../11-Architecture-Diagrams/">Diagram library</a></li>
+<li>Model gateway and provider abstraction</li>
+<li>Model and prompt registries</li>
+<li>Embedding service and vector database</li>
+<li>Feature store and model serving</li>
+<li>RAG retrieval and document ingestion</li>
+<li>Agent orchestration and workflow execution</li>
+<li>MCP and tool registry</li>
+<li>Policy enforcement and human approval workflows</li>
+<li>Evaluation, observability and cost management</li>
+<li>Model lifecycle and retirement controls</li>
 </ul>
+<h2 id="execution-boundary">Execution boundary</h2>
+<p>AI systems produce recommendations, summaries and plans. Deterministic policy services authorize tools and state changes. Agents may not independently modify prices, approve payments, issue refunds, alter inventory or execute procurement transactions.</p>
+<h2 id="agent-architecture">Agent architecture</h2>
+<p>Agents operate with allow-listed tools, named identities, short-term workflow state and controlled retry budgets. Long-term memory requires classification, retention and consent review. Kill switches disable tool execution without deleting audit evidence.</p>
+<h2 id="responsible-ai-controls">Responsible AI controls</h2>
+<ul>
+<li>Risk and privacy assessment</li>
+<li>Prompt-injection and untrusted-content controls</li>
+<li>Human oversight for high-impact decisions</li>
+<li>Evaluation before deployment and monitoring</li>
+<li>Model and data lineage</li>
+<li>Rollback and fallback procedures</li>
+<li>Cost limits and model routing</li>
+</ul>
+<h2 id="data-flow">Data flow</h2>
+<div class="highlight"><pre><span></span><code>flowchart LR
+  User --&gt; Gateway
+  Gateway --&gt; Policy
+  Policy --&gt; Agent
+  Agent --&gt; Tools
+  Tools --&gt; DomainServices
+  DomainServices --&gt; Audit
+  Agent --&gt; Evaluation
+</code></pre></div>
 
 
 
