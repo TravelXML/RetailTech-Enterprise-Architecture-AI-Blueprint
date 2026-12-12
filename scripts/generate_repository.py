@@ -237,7 +237,45 @@ write('scripts/audit_repository.py',audit)
 # Make, requirements, MkDocs
 write('requirements.txt','mkdocs==1.6.1\nmkdocs-material==9.5.44\n')
 write('Makefile','setup:\n\tpython3 -m pip install -r requirements.txt\nserve:\n\tmkdocs serve\nbuild:\n\tmkdocs build --strict\nvalidate:\n\tpython3 scripts/audit_repository.py\ndiagrams:\n\tpython3 scripts/generate_diagram_gallery.py\nindexes:\n\tpython3 scripts/generate_indexes.py\nreport:\n\tpython3 scripts/generate_repository_report.py\n')
-write('mkdocs.yml','site_name: RetailNova Enterprise Architecture & AI Blueprint\ntheme:\n  name: material\n  palette:\n    - scheme: default\n      primary: orange\n      accent: orange\n    - scheme: slate\n      primary: orange\n      accent: orange\n  features:\n    - navigation.tabs\n    - navigation.sections\n    - navigation.top\n    - search.suggest\n    - content.code.copy\nmarkdown_extensions:\n  - pymdownx.superfences\n  - pymdownx.details\n  - tables\nnav:\n  - Home: README.md\n  - Enterprise Context: 00-Enterprise-Context/README.md\n  - TOGAF ADM: 09-TOGAF-ADM/README.md\n  - AI Transformation: 10-AI-Transformation/README.md\n  - Catalogues: 14-Architecture-Catalogues/README.md\n  - Matrices: 15-Architecture-Matrices/README.md\n  - Diagrams: 11-Architecture-Diagrams/README.md\n  - Templates: 12-Architecture-Templates/Template-Index/README.md\n  - Roadmap: 17-Architecture-Roadmaps/README.md\n  - Case Studies: 13-Case-Studies/README.md\n')
+write('mkdocs.yml','''site_name: RetailNova Enterprise Architecture & AI Blueprint
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: orange
+      accent: orange
+    - scheme: slate
+      primary: orange
+      accent: orange
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - tables
+nav:
+  - Home: README.md
+  - Enterprise Context: 00-Enterprise-Context/README.md
+  - TOGAF ADM: 09-TOGAF-ADM/README.md
+  - AI Transformation: 10-AI-Transformation/README.md
+  - Catalogues: 14-Architecture-Catalogues/README.md
+  - Matrices: 15-Architecture-Matrices/README.md
+  - Diagrams: 11-Architecture-Diagrams/README.md
+  - Templates: 12-Architecture-Templates/Template-Index/README.md
+  - Roadmap: 17-Architecture-Roadmaps/README.md
+  - Case Studies: 13-Case-Studies/README.md
+docs_dir: docs
+site_dir: site
+''')
 
 # Utility scripts
 for name,code in {
