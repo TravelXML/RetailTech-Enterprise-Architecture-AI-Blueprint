@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% set seo_title = page.meta.title if page and page.meta and page.meta.title else page.title if page else config.site_name %}
+  {% set seo_description = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  <meta name="description" content="{{ seo_description }}">
+  {% if page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+  {% if page and page.meta and page.meta.robots %}<meta name="robots" content="{{ page.meta.robots }}">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ seo_title }}">
+  <meta property="og:description" content="{{ seo_description }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ seo_title }}">
+  <meta name="twitter:description" content="{{ seo_description }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "{{ seo_title | replace('"', '\\"') }}",
+    "description": "{{ seo_description | replace('"', '\\"') }}"{% if page and page.canonical_url %},
+    "url": "{{ page.canonical_url }}"{% endif %},
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "{{ config.site_name | replace('"', '\\"') }}",
+      "url": "{{ config.site_url }}"
+    }
+  }
+  </script>
+{% endblock %}
