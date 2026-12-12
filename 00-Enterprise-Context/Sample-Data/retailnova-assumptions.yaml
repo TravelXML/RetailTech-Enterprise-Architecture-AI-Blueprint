@@ -1,0 +1,33 @@
+# RetailNova enterprise assumptions - all values are fictional sample data
+enterprise:
+  brand: UltimateSystemDesign
+  name: RetailNova
+  industry: Omnichannel Retail
+  headquarters: Bengaluru, India
+  countries: 12
+  stores: 1200
+  distribution_centres: 35
+  fulfilment_centres: 20
+  employees: 45000
+  technology_employees: 1500
+  active_customers: 25000000
+  active_skus: 2000000
+  marketplace_sellers: 15000
+  annual_revenue_usd: 5000000000
+  annual_gmv_usd: 7500000000
+  daily_orders: 350000
+  peak_daily_orders: 1000000
+  peak_orders_per_second: 500
+  annual_technology_budget_usd: 150000000
+  transformation_months: 36
+  primary_cloud: Google Cloud
+  data_resident_regions: [asia-south1, europe-west1]
+  architecture_disclaimer: "Fictional sample data for architecture practice; not an actual operational profile."
+performance:
+  store_checkout_availability: "99.99%"
+  ecommerce_availability: "99.95%"
+  product_search_p95_ms: 200
+  inventory_lookup_p95_ms: 150
+  inventory_event_p99_seconds: 5
+  critical_commerce_rto_minutes: 15
+  critical_commerce_rpo_minutes: 1

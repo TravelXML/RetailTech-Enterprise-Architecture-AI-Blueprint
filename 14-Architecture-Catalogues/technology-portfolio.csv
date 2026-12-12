@@ -1,0 +1,31 @@
+ID,Name,Category,Standard,Owner
+TECH-001,Google Cloud,Compute,Selected,Technology Standards Board
+TECH-002,GKE,Integration,Selected,Technology Standards Board
+TECH-003,Cloud Run,Data,Selected,Technology Standards Board
+TECH-004,API Gateway,Security,Selected,Technology Standards Board
+TECH-005,Pub/Sub,Operations,Selected,Technology Standards Board
+TECH-006,Kafka,Edge,Selected,Technology Standards Board
+TECH-007,PostgreSQL,Cloud,Selected,Technology Standards Board
+TECH-008,Cloud SQL,Compute,Selected,Technology Standards Board
+TECH-009,Redis,Integration,Selected,Technology Standards Board
+TECH-010,OpenSearch,Data,Selected,Technology Standards Board
+TECH-011,Cloud Storage,Security,Selected,Technology Standards Board
+TECH-012,BigQuery,Operations,Selected,Technology Standards Board
+TECH-013,Looker,Edge,Selected,Technology Standards Board
+TECH-014,Cloud CDN,Cloud,Selected,Technology Standards Board
+TECH-015,Cloud WAF,Compute,Selected,Technology Standards Board
+TECH-016,Identity Platform,Integration,Selected,Technology Standards Board
+TECH-017,Secret Manager,Data,Selected,Technology Standards Board
+TECH-018,Cloud KMS,Security,Selected,Technology Standards Board
+TECH-019,Cloud CI/CD,Operations,Selected,Technology Standards Board
+TECH-020,Terraform,Edge,Selected,Technology Standards Board
+TECH-021,OpenTelemetry,Cloud,Selected,Technology Standards Board
+TECH-022,Prometheus,Compute,Selected,Technology Standards Board
+TECH-023,Grafana,Integration,Selected,Technology Standards Board
+TECH-024,Velero,Data,Selected,Technology Standards Board
+TECH-025,Istio Service Mesh,Security,Evaluated,Technology Standards Board
+TECH-026,POS Edge Runtime,Operations,Evaluated,Technology Standards Board
+TECH-027,RFID/IoT Gateway,Edge,Evaluated,Technology Standards Board
+TECH-028,Warehouse Control API,Cloud,Evaluated,Technology Standards Board
+TECH-029,Dataflow,Compute,Evaluated,Technology Standards Board
+TECH-030,Backup Vault,Integration,Evaluated,Technology Standards Board

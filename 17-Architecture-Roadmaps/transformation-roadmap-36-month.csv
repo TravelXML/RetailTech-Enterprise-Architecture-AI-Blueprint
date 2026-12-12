@@ -1,0 +1,13 @@
+Quarter,WorkStream,Outcome,InvestmentBand
+1,Governance and landing zone,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+2,Identity and API foundation,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+3,Data and observability,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+4,Commerce catalogue,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+5,Inventory and DOM,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+6,Payments and search,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+7,Omnichannel BOPIS/BORIS,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+8,Store edge and WMS,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+9,Enterprise AI platform,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+10,Forecasting and replenishment,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+11,AI support and RAG,Implemented controls and verified operating evidence,USD 5-15 million illustrative
+12,Optimization and decommission,Implemented controls and verified operating evidence,USD 5-15 million illustrative

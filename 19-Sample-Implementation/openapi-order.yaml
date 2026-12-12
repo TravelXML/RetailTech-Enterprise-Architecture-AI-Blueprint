@@ -1,0 +1,13 @@
+openapi: 3.0.3
+info:
+  title: RetailNova illustrative Order API
+  version: 1.0.0
+paths:
+  /orders:
+    post:
+      operationId: createOrder
+      responses:
+        "201":
+          description: Order created
+        "409":
+          description: Duplicate or conflicting request

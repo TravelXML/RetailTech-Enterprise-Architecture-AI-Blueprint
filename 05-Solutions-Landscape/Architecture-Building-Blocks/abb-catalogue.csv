@@ -1,0 +1,41 @@
+ID,Name,Purpose,Responsibilities,Interfaces,Owner,Lifecycle,Requirements
+ABB-001,API Governance,Reusable api governance capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-001
+ABB-002,Event Streaming,Reusable event streaming capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-002
+ABB-003,Distributed Cache,Reusable distributed cache capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-003
+ABB-004,Container Orchestration,Reusable container orchestration capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-004
+ABB-005,Product Search,Reusable product search capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-005
+ABB-006,LLM Gateway,Reusable llm gateway capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-006
+ABB-007,Enterprise Identity,Reusable enterprise identity capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-007
+ABB-008,Inventory Reservation,Reusable inventory reservation capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-008
+ABB-009,Payment Orchestration,Reusable payment orchestration capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-009
+ABB-010,Customer 360,Reusable customer 360 capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-010
+ABB-011,Product 360,Reusable product 360 capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-011
+ABB-012,Inventory 360,Reusable inventory 360 capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-012
+ABB-013,Lakehouse,Reusable lakehouse capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-013
+ABB-014,Feature Store,Reusable feature store capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-014
+ABB-015,Model Registry,Reusable model registry capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-015
+ABB-016,Prompt Registry,Reusable prompt registry capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-016
+ABB-017,Vector Retrieval,Reusable vector retrieval capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-017
+ABB-018,Agent Orchestration,Reusable agent orchestration capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-018
+ABB-019,Policy Enforcement,Reusable policy enforcement capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-019
+ABB-020,Human Approval,Reusable human approval capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-020
+ABB-021,Observability,Reusable observability capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-021
+ABB-022,Secrets Management,Reusable secrets management capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-022
+ABB-023,Key Management,Reusable key management capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-023
+ABB-024,Network Segmentation,Reusable network segmentation capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-024
+ABB-025,Fraud Detection,Reusable fraud detection capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-025
+ABB-026,Data Quality,Reusable data quality capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-026
+ABB-027,Master Data Management,Reusable master data management capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-027
+ABB-028,Transaction Outbox,Reusable transaction outbox capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-028
+ABB-029,Idempotency,Reusable idempotency capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-029
+ABB-030,Circuit Breaking,Reusable circuit breaking capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-030
+ABB-031,Rate Limiting,Reusable rate limiting capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-031
+ABB-032,Store Edge,Reusable store edge capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-032
+ABB-033,Offline POS Sync,Reusable offline pos sync capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-033
+ABB-034,WAF,Reusable waf capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-034
+ABB-035,Disaster Recovery,Reusable disaster recovery capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-035
+ABB-036,CI/CD,Reusable ci/cd capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-036
+ABB-037,Infrastructure as Code,Reusable infrastructure as code capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-037
+ABB-038,Data Lineage,Reusable data lineage capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-038
+ABB-039,Consent Management,Reusable consent management capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-039
+ABB-040,Audit Logging,Reusable audit logging capability,"Define, enforce and operate the capability",Versioned API or event contract,Domain Architect,Active,NFR-040

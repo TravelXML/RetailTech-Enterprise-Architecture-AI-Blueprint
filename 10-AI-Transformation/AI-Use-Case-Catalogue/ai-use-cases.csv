@@ -1,0 +1,36 @@
+ID,Name,Capability,Technique,Risk,Status,CostEstimateUSD,Control
+AI-UC-001,Demand forecasting,CAP-001,Predictive ML,Medium,Assessed,52500,Human approval for business-critical effects
+AI-UC-002,Inventory optimization,CAP-002,Predictive ML,Medium,Assessed,55000,Human approval for business-critical effects
+AI-UC-003,Intelligent stock replenishment,CAP-003,Predictive ML,Medium,Assessed,57500,Human approval for business-critical effects
+AI-UC-004,Dynamic pricing,CAP-004,Predictive ML,High,Assessed,60000,Human approval for business-critical effects
+AI-UC-005,Markdown optimization,CAP-005,Predictive ML,Medium,Assessed,62500,Human approval for business-critical effects
+AI-UC-006,Promotion optimization,CAP-006,Predictive ML,Medium,Assessed,65000,Human approval for business-critical effects
+AI-UC-007,Personalized recommendations,CAP-007,Predictive ML,Medium,Assessed,67500,Human approval for business-critical effects
+AI-UC-008,Semantic product search,CAP-008,Generative AI or agent workflow,Medium,Assessed,70000,Human approval for business-critical effects
+AI-UC-009,AI shopping assistant,CAP-009,Generative AI or agent workflow,Medium,Assessed,72500,Human approval for business-critical effects
+AI-UC-010,Customer support agents,CAP-010,Generative AI or agent workflow,High,Assessed,75000,Human approval for business-critical effects
+AI-UC-011,Product content generation,CAP-011,Generative AI or agent workflow,Medium,Assessed,77500,Human approval for business-critical effects
+AI-UC-012,Catalogue normalization,CAP-012,Generative AI or agent workflow,Medium,Assessed,80000,Human approval for business-critical effects
+AI-UC-013,Product attribute extraction,CAP-013,Generative AI or agent workflow,Medium,Assessed,82500,Human approval for business-critical effects
+AI-UC-014,Supplier intelligence,CAP-014,Generative AI or agent workflow,Medium,Assessed,85000,Human approval for business-critical effects
+AI-UC-015,Procurement assistants,CAP-015,Generative AI or agent workflow,High,Assessed,87500,Human approval for business-critical effects
+AI-UC-016,Automated invoice processing,CAP-016,Generative AI or agent workflow,High,Assessed,90000,Human approval for business-critical effects
+AI-UC-017,Fraud detection,CAP-017,Predictive ML,High,Assessed,92500,Human approval for business-critical effects
+AI-UC-018,Payment risk assessment,CAP-018,Predictive ML,High,Assessed,95000,Human approval for business-critical effects
+AI-UC-019,Financial reconciliation,CAP-019,Generative AI or agent workflow,Medium,Assessed,97500,Human approval for business-critical effects
+AI-UC-020,Returns fraud detection,CAP-020,Predictive ML,High,Assessed,100000,Human approval for business-critical effects
+AI-UC-021,Intelligent order orchestration,CAP-021,Generative AI or agent workflow,High,Assessed,102500,Human approval for business-critical effects
+AI-UC-022,Delivery route optimization,CAP-022,Generative AI or agent workflow,Medium,Assessed,105000,Human approval for business-critical effects
+AI-UC-023,Warehouse picking optimization,CAP-023,Generative AI or agent workflow,Medium,Assessed,107500,Human approval for business-critical effects
+AI-UC-024,Shelf monitoring,CAP-024,Predictive ML,Medium,Assessed,110000,Human approval for business-critical effects
+AI-UC-025,Loss prevention,CAP-025,Predictive ML,High,Assessed,112500,Human approval for business-critical effects
+AI-UC-026,Workforce scheduling,CAP-026,Generative AI or agent workflow,Medium,Assessed,115000,Human approval for business-critical effects
+AI-UC-027,Enterprise knowledge management,CAP-027,Generative AI or agent workflow,Medium,Assessed,117500,Human approval for business-critical effects
+AI-UC-028,AI-assisted software engineering,CAP-028,Generative AI or agent workflow,Medium,Assessed,120000,Human approval for business-critical effects
+AI-UC-029,Automated incident triage,CAP-029,Generative AI or agent workflow,Medium,Assessed,122500,Human approval for business-critical effects
+AI-UC-030,Executive decision support,CAP-030,Generative AI or agent workflow,Medium,Assessed,125000,Human approval for business-critical effects
+AI-UC-031,Contract intelligence,CAP-031,Generative AI or agent workflow,High,Assessed,127500,Human approval for business-critical effects
+AI-UC-032,Sustainability forecasting,CAP-032,Generative AI or agent workflow,Medium,Assessed,130000,Human approval for business-critical effects
+AI-UC-033,Customer sentiment analysis,CAP-033,Generative AI or agent workflow,Medium,Assessed,132500,Human approval for business-critical effects
+AI-UC-034,Customer churn prediction,CAP-034,Predictive ML,Medium,Assessed,135000,Human approval for business-critical effects
+AI-UC-035,Customer lifetime value prediction,CAP-035,Predictive ML,Medium,Assessed,137500,Human approval for business-critical effects

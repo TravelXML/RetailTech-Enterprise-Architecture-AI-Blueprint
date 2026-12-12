@@ -1,0 +1,21 @@
+ID,Name,Statement,Rationale,Owner
+PRIN-001,Digital-first,Digital-first is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-002,API-first,API-first is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-003,Cloud-enabled,Cloud-enabled is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-004,Data is a governed product,Data is a governed product is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-005,Security by design,Security by design is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-006,Privacy by default,Privacy by default is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-007,Reuse before buy or build,Reuse before buy or build is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-008,Event-driven for state change,Event-driven for state change is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-009,Offline continuity,Offline continuity is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-010,Resilient degradation,Resilient degradation is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-011,Automate operations,Automate operations is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-012,Measure outcomes,Measure outcomes is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-013,Separation of duties,Separation of duties is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-014,Human control of AI actions,Human control of AI actions is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-015,Modular modernisation,Modular modernisation is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-016,Observability from inception,Observability from inception is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-017,Cost transparency,Cost transparency is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-018,Accessibility by default,Accessibility by default is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-019,Design for 12 countries,Design for 12 countries is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board
+PRIN-020,Document decisions,Document decisions is a mandatory architecture decision driver for RetailNova.,"Improves consistency, resilience, governance, or delivery speed.",Architecture Board

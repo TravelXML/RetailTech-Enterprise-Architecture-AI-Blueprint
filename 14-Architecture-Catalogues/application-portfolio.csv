@@ -1,0 +1,41 @@
+ID,Name,Purpose,Owner,Lifecycle,Disposition,Availability
+APP-001,eCommerce Storefront,Provides governed ecommerce storefront capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-002,Mobile App,Provides governed mobile app capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-003,Store POS,Provides governed store pos capability.,Domain Technical Owner,Active,Migrate,99.99%
+APP-004,API Gateway,Provides governed api gateway capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-005,Identity Platform,Provides governed identity platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-006,PIM,Provides governed pim capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-007,DAM,Provides governed dam capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-008,Catalogue Service,Provides governed catalogue service capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-009,Search Service,Provides governed search service capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-010,Pricing Service,Provides governed pricing service capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-011,Promotion Service,Provides governed promotion service capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-012,Cart Service,Provides governed cart service capability.,Domain Technical Owner,Active,Migrate,99.99%
+APP-013,Checkout Service,Provides governed checkout service capability.,Domain Technical Owner,Active,Migrate,99.99%
+APP-014,OMS,Provides governed oms capability.,Domain Technical Owner,Active,Invest,99.99%
+APP-015,IMS,Provides governed ims capability.,Domain Technical Owner,Active,Invest,99.99%
+APP-016,WMS,Provides governed wms capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-017,TMS,Provides governed tms capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-018,Supplier Management,Provides governed supplier management capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-019,Marketplace Platform,Provides governed marketplace platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-020,Payment Orchestrator,Provides governed payment orchestrator capability.,Domain Technical Owner,Active,Invest,99.99%
+APP-021,Returns Management,Provides governed returns management capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-022,ERP,Provides governed erp capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-023,CRM,Provides governed crm capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-024,Customer Data Platform,Provides governed customer data platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-025,Loyalty Platform,Provides governed loyalty platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-026,Notification Service,Provides governed notification service capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-027,Fraud Platform,Provides governed fraud platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-028,Data Platform,Provides governed data platform capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-029,AI Platform,Provides governed ai platform capability.,Domain Technical Owner,Active,Invest,99.95%
+APP-030,Enterprise Integration Platform,Provides governed enterprise integration platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-031,Point-to-point Integration Hub,Provides governed point-to-point integration hub capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-032,Store Back Office,Provides governed store back office capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-033,Warehouse Control System,Provides governed warehouse control system capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-034,Carrier Portal,Provides governed carrier portal capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-035,Tax Engine,Provides governed tax engine capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-036,Billing Platform,Provides governed billing platform capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-037,Settlement Service,Provides governed settlement service capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-038,Accounts Payable,Provides governed accounts payable capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-039,Accounts Receivable,Provides governed accounts receivable capability.,Domain Technical Owner,Active,Migrate,99.95%
+APP-040,Store Security Platform,Provides governed store security platform capability.,Domain Technical Owner,Active,Migrate,99.95%
