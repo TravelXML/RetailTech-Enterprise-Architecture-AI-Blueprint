@@ -1,0 +1,17 @@
+{
+  "orderId": "ORD-SYN-00001",
+  "customerId": "CUST-SYN-00001",
+  "channel": "Mobile",
+  "currency": "USD",
+  "lines": [
+    {
+      "sku": "SKU-0001",
+      "quantity": 2,
+      "unitPrice": 23.2
+    }
+  ],
+  "delivery": {
+    "type": "BOPIS",
+    "storeId": "STORE-001"
+  }
+}

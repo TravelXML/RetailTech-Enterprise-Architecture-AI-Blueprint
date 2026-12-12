@@ -1,0 +1,13 @@
+store_id,store_name,country_code,city,status,fulfilment_enabled
+STORE-001,RetailNova Store 001,IN,Bengaluru,Active,true
+STORE-002,RetailNova Store 002,SG,Singapore,Active,true
+STORE-003,RetailNova Store 003,AE,Dubai,Active,true
+STORE-004,RetailNova Store 004,MY,Kuala Lumpur,Active,true
+STORE-005,RetailNova Store 005,TH,Bangkok,Active,true
+STORE-006,RetailNova Store 006,ID,Jakarta,Active,true
+STORE-007,RetailNova Store 007,PH,Manila,Active,true
+STORE-008,RetailNova Store 008,VN,Ho Chi Minh City,Active,true
+STORE-009,RetailNova Store 009,AU,Sydney,Active,true
+STORE-010,RetailNova Store 010,GB,London,Active,true
+STORE-011,RetailNova Store 011,DE,Berlin,Active,false
+STORE-012,RetailNova Store 012,NL,Amsterdam,Opening,false

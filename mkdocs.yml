@@ -59,6 +59,7 @@ nav:
       - Enterprise Profile: 00-Enterprise-Context/Enterprise-Profile/retailnova-profile.md
       - Strategic Objectives: 00-Enterprise-Context/Business-Strategy/strategic-objectives.md
       - Business Model: 00-Enterprise-Context/Business-Model/business-model-canvas.md
+      - Sample Data: 00-Enterprise-Context/Sample-Data/README.md
   - Architecture Repository:
       - Metamodel: 01-Architecture-Metamodel/README.md
       - Architecture Landscape: 02-Architecture-Landscape/README.md

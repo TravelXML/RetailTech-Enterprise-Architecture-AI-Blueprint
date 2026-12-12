@@ -389,3 +389,13 @@ Key implementation reports:
 - [Known Limitations](KNOWN-LIMITATIONS.md)
 - [Implementation Status](IMPLEMENTATION-STATUS.md)
 
+## 34. Sample Data
+
+Synthetic CSV and JSON datasets are available at [00-Enterprise-Context/Sample-Data](00-Enterprise-Context/Sample-Data/README.md). They cover stores, products, warehouses, inventory, customers, orders, suppliers, sellers and payments.
+
+Generate or refresh the datasets with:
+
+```bash
+make sample-data
+```
+

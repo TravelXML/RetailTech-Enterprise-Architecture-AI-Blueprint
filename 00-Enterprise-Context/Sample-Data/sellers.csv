@@ -1,0 +1,16 @@
+seller_id,seller_name,country_code,commission_rate,status
+SELL-SYN-00001,Synthetic Marketplace Seller 001,IN,12.00,Active
+SELL-SYN-00002,Synthetic Marketplace Seller 002,SG,10.50,Active
+SELL-SYN-00003,Synthetic Marketplace Seller 003,AE,12.00,Active
+SELL-SYN-00004,Synthetic Marketplace Seller 004,MY,10.50,Active
+SELL-SYN-00005,Synthetic Marketplace Seller 005,TH,12.00,Active
+SELL-SYN-00006,Synthetic Marketplace Seller 006,ID,10.50,Active
+SELL-SYN-00007,Synthetic Marketplace Seller 007,PH,12.00,Active
+SELL-SYN-00008,Synthetic Marketplace Seller 008,VN,10.50,Active
+SELL-SYN-00009,Synthetic Marketplace Seller 009,AU,12.00,Active
+SELL-SYN-00010,Synthetic Marketplace Seller 010,GB,10.50,Active
+SELL-SYN-00011,Synthetic Marketplace Seller 011,DE,12.00,Active
+SELL-SYN-00012,Synthetic Marketplace Seller 012,NL,10.50,Active
+SELL-SYN-00013,Synthetic Marketplace Seller 013,IN,12.00,Active
+SELL-SYN-00014,Synthetic Marketplace Seller 014,SG,10.50,Review
+SELL-SYN-00015,Synthetic Marketplace Seller 015,AE,12.00,Review

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://travelxml.github.io/RetailTech-Enterprise-Architecture-AI-Blueprint/schemas/order-sample.schema.json",
+  "title": "RetailNova Synthetic Order",
+  "type": "object",
+  "required": ["orderId", "customerId", "channel", "currency", "lines"],
+  "additionalProperties": false,
+  "properties": {
+    "orderId": { "type": "string", "pattern": "^ORD-SYN-[0-9]{5}$" },
+    "customerId": { "type": "string", "pattern": "^CUST-SYN-[0-9]{5}$" },
+    "channel": { "enum": ["Web", "Mobile", "Store", "B2B", "Marketplace"] },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["sku", "quantity", "unitPrice"],
+        "additionalProperties": false,
+        "properties": {
+          "sku": { "type": "string", "pattern": "^SKU-[0-9]{4}$" },
+          "quantity": { "type": "integer", "minimum": 1, "maximum": 100 },
+          "unitPrice": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "properties": {
+        "type": { "enum": ["Delivery", "BOPIS", "BORIS", "ShipFromStore"] },
+        "storeId": { "type": "string", "pattern": "^STORE-[0-9]{3}$" }
+      }
+    }
+  }
+}
